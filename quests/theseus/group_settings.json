@@ -1,0 +1,38 @@
+{
+  "Эпоха 0: Первые шаги и Кремень": {
+    "icon": "primity:flint_axe",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Быт, Кухня, Склад и Путешествия": {
+    "icon": "travelersbackpack:travelers_backpack",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Эпоха 1: Сплавы, Алмазы и Create": {
+    "icon": "create:andesite_casing",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Эпоха 2: Незер, Латунь и Поезда": {
+    "icon": "create:precision_mechanism",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Эпоха 3: Заводы Oritech и Powah!": {
+    "icon": "oritech:motor",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Эпоха 4: Mekanism, Реакторы и Финал": {
+    "icon": "mekanism:steel_casing",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  }
+}

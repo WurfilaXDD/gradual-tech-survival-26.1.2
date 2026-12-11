@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:precision_mechanism"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Точный механизм (Конвейерная сборка)",
+    "subtitle": "Ключевой компонент для перехода в Oritech!",
+    "description": [
+      "Точный механизм создаётся только пошаговой сборкой (Sequenced Assembly) на конвейере!",
+      "КАК ПОСТРОИТЬ ЛИНИЮ:",
+      "• Поставь над конвейером 3 Деплойера подряд (на высоте 1 блока над лентой).",
+      "• Вложи в руки Деплойеров по порядку: 1) Малая шестерня → 2) Большая шестерня → 3) Железный самородок.",
+      "• Пусти по ленте Золотой лист (нужно 5 кругов — либо зацикли ленту, либо пропусти 5 раз). Шанс успеха 80%.",
+      "ПО НАШЕМУ ДАТАПАКУ: Точный механизм обязателен для крафта Моторов Oritech!"
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          475,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_deployer"
+  ],
+  "tasks": {
+    "pm": {
+      "type": "theseus:item",
+      "title": "Точный механизм",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:precision_mechanism"
+      },
+      "item": "create:precision_mechanism",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "70 опыта",
+      "xptype": "points",
+      "amount": 70
+    }
+  }
+}

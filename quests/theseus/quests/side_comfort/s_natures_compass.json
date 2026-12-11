@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "naturescompass:naturescompass"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Компас Природы",
+    "subtitle": "Поиск любых биомов Terralith и Tectonic",
+    "description": [
+      "Мир огромный и разнообразный — Компас Природы покажет точное направление и расстояние до нужного биома (например, пустыни, тайги или редких гор).",
+      "ТОЧНЫЙ КРАФТ (3×3): 4 любых саженца по углам, 4 любых бревна по сторонам, обычный Компас в центре."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          0,
+          190
+        ]
+      }
+    }
+  },
+  "dependencies": [],
+  "tasks": {
+    "nc": {
+      "type": "theseus:item",
+      "title": "Nature's Compass",
+      "icon": {
+        "type": "theseus:item",
+        "item": "naturescompass:naturescompass"
+      },
+      "item": "naturescompass:naturescompass",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:mechanical_mixer"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Механический миксер и Чаша",
+    "subtitle": "Экономичные сплавы и база под Латунь",
+    "description": [
+      "Миксер смешивает предметы и жидкости прямо в Чаше (Basin).",
+      "УСТАНОВКА: поставь Чашу, а ровно на 1 блок выше — Миксер. ВАЖНО: миксер запускается только при скорости вращения не ниже 30 RPM (ускорь шестернями!).",
+      "Уже сейчас в нём можно делать Андезитовый сплав в 2 раза дешевле, а в Эпохе 2 — плавить Латунь!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          380,
+          45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_water_power"
+  ],
+  "tasks": {
+    "mixer": {
+      "type": "theseus:item",
+      "title": "Механический миксер",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:mechanical_mixer"
+      },
+      "item": "create:mechanical_mixer",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "basin": {
+      "type": "theseus:item",
+      "title": "Чаша",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:basin"
+      },
+      "item": "create:basin",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "40 опыта",
+      "xptype": "points",
+      "amount": 40
+    }
+  }
+}

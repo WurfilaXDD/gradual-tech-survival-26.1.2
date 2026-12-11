@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:mechanical_saw"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Механическая пила и Бур",
+    "subtitle": "Автоматизация леса и буровые машины",
+    "description": [
+      "• Механическая пила: при подаче вращения спиливает дерево целиком, а стоящая лезвием вверх — пилит брёвна в доски.",
+      "• Механический бур: копает блоки перед собой (прикрути несколько буров к вагонетке через Cart Assembler — получишь тоннелепроходческую машину!)."
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          475,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_mixer"
+  ],
+  "tasks": {
+    "saw": {
+      "type": "theseus:item",
+      "title": "Механическая пила",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:mechanical_saw"
+      },
+      "item": "create:mechanical_saw",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "drill": {
+      "type": "theseus:item",
+      "title": "Механический бур",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:mechanical_drill"
+      },
+      "item": "create:mechanical_drill",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

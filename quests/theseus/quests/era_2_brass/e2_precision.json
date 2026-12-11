@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:precision_mechanism"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/octagons.png",
+    "title": "ВРАТА ЭПОХИ 3: Индустриальный прорыв",
+    "subtitle": "Снимает хардлок Эпохи 3 (Oritech + Powah!) на всю команду!",
+    "description": [
+      "Ты освоил Незер, Латунь, Точные механизмы и Паровую энергетику!",
+      "Подготовь стартовый комплект для перехода к электричеству: 4 Точных механизма и 8 Латунных корпусов.",
+      "ЧТО АВТОМАТИЧЕСКИ ОТКРОЕТСЯ (Chapters):",
+      "• Весь мод ORITECH (анимированные мультиблочные заводы, никель, Единая Сталь, нефть, лазеры, дроны).",
+      "• Весь мод POWAH! (генераторы FE/RF, Энергизирующая сфера, беспроводная передача энергии)."
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          585,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_precision_mech",
+    "e2_steam_engine"
+  ],
+  "tasks": {
+    "pm": {
+      "type": "theseus:item",
+      "title": "Точный механизм",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:precision_mechanism"
+      },
+      "item": "create:precision_mechanism",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "bc": {
+      "type": "theseus:item",
+      "title": "Латунный корпус",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:brass_casing"
+      },
+      "item": "create:brass_casing",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "100 опыта",
+      "xptype": "points",
+      "amount": 100
+    },
+    "unlock_stage": {
+      "type": "theseus:command",
+      "title": "Открыть Эпоху 3 (Oritech и Powah!)",
+      "command": "chapters add @a gradual_tech:era_3"
+    }
+  },
+  "settings": {
+    "auto_claim_rewards": true,
+    "unlock_notification": true
+  }
+}

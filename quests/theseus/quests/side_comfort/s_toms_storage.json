@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "toms_storage:crafting_terminal"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Единый склад (Tom's Simple Storage)",
+    "subtitle": "Общий поиск по всем сундукам и верстак",
+    "description": [
+      "Устали с другом искать ресурсы по десятку сундуков? Соберите склад Tom's Simple Storage!",
+      "КАК ПОСТРОИТЬ:",
+      "1) Поставь Inventory Connector вплотную к стене из сундуков, бочек или Хранилищ Create (все касающиеся друг друга контейнеры подключатся автоматически!).",
+      "2) Прилепи к коннектору Crafting Terminal — и у вас общий склад с поиском и встроенным верстаком."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          220,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [],
+  "tasks": {
+    "conn": {
+      "type": "theseus:item",
+      "title": "Inventory Connector",
+      "icon": {
+        "type": "theseus:item",
+        "item": "toms_storage:inventory_connector"
+      },
+      "item": "toms_storage:inventory_connector",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "term": {
+      "type": "theseus:item",
+      "title": "Crafting Terminal",
+      "icon": {
+        "type": "theseus:item",
+        "item": "toms_storage:crafting_terminal"
+      },
+      "item": "toms_storage:crafting_terminal",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "40 опыта",
+      "xptype": "points",
+      "amount": 40
+    }
+  }
+}

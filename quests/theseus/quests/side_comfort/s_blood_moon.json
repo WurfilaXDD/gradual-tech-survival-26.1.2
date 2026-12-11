@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:clock"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Лунные циклы и Кровавая Луна",
+    "subtitle": "Enhanced Celestials 2",
+    "description": [
+      "По ночам случаются особые лунные события:",
+      "• Кровавая Луна: спать НЕЛЬЗЯ, мобы спавнятся чаще и ближе — пересиди её в укреплённой базе у горящего костра!",
+      "• Луна Урожая: фермы и урожай дают повышенный дроп.",
+      "• Голубая Луна: удача при добыче и луте."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          380,
+          190
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "s_thermometer"
+  ],
+  "tasks": {
+    "ack": {
+      "type": "theseus:check",
+      "title": "Принять к сведению правила лунных событий"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "15 опыта",
+      "xptype": "points",
+      "amount": 15
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:nickel_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Никель и Магнитные катушки",
+    "subtitle": "Сырьё электрической эры",
+    "description": [
+      "Добро пожаловать в Эпоху 3! Начинаем строить электрическую промышленность.",
+      "1) Накопай Никелевую руду (встречается на глубинах под землёй) и переплавь в слитки.",
+      "2) Скрафти Магнитные катушки (Magnetic Coil) — они нужны для электромоторов и всех станков Oritech.",
+      "3) Заодно примечай чёрные нефтяные источники на поверхности — скоро займёмся нефтепереработкой!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_precision"
+  ],
+  "tasks": {
+    "ni": {
+      "type": "theseus:item",
+      "title": "Слиток никеля",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:nickel_ingot"
+      },
+      "item": "oritech:nickel_ingot",
+      "amount": 16,
+      "collection": "automatic"
+    },
+    "coil": {
+      "type": "theseus:item",
+      "title": "Магнитная катушка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:magnetic_coil"
+      },
+      "item": "oritech:magnetic_coil",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "50 опыта",
+      "xptype": "points",
+      "amount": 50
+    }
+  }
+}

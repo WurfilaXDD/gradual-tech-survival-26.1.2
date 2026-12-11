@@ -1,0 +1,72 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:flint_and_steel"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/octagons.png",
+    "title": "ВРАТА ЭПОХИ 2: Допуск в Незер",
+    "subtitle": "Снимает хардлок Эпохи 2 на всю команду!",
+    "description": [
+      "Ты построил андезитовую мастерскую Create и готов к Незеру!",
+      "Добудь 10 Обсидиана алмазной киркой и скрафти Огниво (железный слиток + кремень).",
+      "ЧТО АВТОМАТИЧЕСКИ ОТКРОЕТСЯ (Chapters):",
+      "• Вход в измерение НЕЗЕР.",
+      "• Горелка сполоха, Латунь, Латунные корпуса, Точные механизмы.",
+      "• Паровой котёл, Механические крафтеры, Поезда Create и Незерит!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          675,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_diamond_gear",
+    "e1_copper_fluids"
+  ],
+  "tasks": {
+    "obs": {
+      "type": "theseus:item",
+      "title": "Обсидиан",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:obsidian"
+      },
+      "item": "minecraft:obsidian",
+      "amount": 10,
+      "collection": "automatic"
+    },
+    "fns": {
+      "type": "theseus:item",
+      "title": "Огниво",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:flint_and_steel"
+      },
+      "item": "minecraft:flint_and_steel",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "80 опыта",
+      "xptype": "points",
+      "amount": 80
+    },
+    "unlock_stage": {
+      "type": "theseus:command",
+      "title": "Открыть Эпоху 2 (Незер, Латунь, Пар, Поезда)",
+      "command": "chapters add @a gradual_tech:era_2"
+    }
+  },
+  "settings": {
+    "auto_claim_rewards": true,
+    "unlock_notification": true
+  }
+}

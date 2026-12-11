@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:brass_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Выплавка Латуни",
+    "subtitle": "Металл точной механики и электроники",
+    "description": [
+      "ТОЧНЫЙ РЕЦЕПТ Латуни:",
+      "• Поставь Горелку сполоха → над ней Чашу (Basin) → на 1 блок выше Миксер (минимум 30 RPM).",
+      "• Закинь в чашу 1 Медный слиток + 1 Цинковый слиток и разогрей горелку топливом.",
+      "• Получишь 2 Слитка Латуни! Накопи минимум 16 штук."
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          190,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_blaze_burner"
+  ],
+  "tasks": {
+    "brass": {
+      "type": "theseus:item",
+      "title": "Слитки латуни",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:brass_ingot"
+      },
+      "item": "create:brass_ingot",
+      "amount": 16,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "50 опыта",
+      "xptype": "points",
+      "amount": 50
+    }
+  }
+}

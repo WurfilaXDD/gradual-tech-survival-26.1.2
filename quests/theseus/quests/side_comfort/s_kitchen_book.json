@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "cookingforblockheads:crafting_book"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hearts.png",
+    "title": "Кулинарная книга",
+    "subtitle": "Начало многоблочной кухни",
+    "description": [
+      "Кулинарная книга из Cooking for Blockheads (крафт: обычная книга в печи → #NoFilter, затем с алмазом или верстаком — смотри в JEI) позволяет готовить блюда в один клик.",
+      "Помести её на Кухонный стол — и она свяжет всю кухню воедино!"
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          220,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [],
+  "tasks": {
+    "book": {
+      "type": "theseus:item",
+      "title": "Кулинарная книга (Crafting)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "cookingforblockheads:crafting_book"
+      },
+      "item": "cookingforblockheads:crafting_book",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

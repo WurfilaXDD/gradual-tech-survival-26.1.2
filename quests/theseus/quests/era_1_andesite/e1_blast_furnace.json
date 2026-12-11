@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:blast_furnace"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/default.png",
+    "title": "Доменная печь и Наковальня",
+    "subtitle": "Первые плоды Эпохи 1",
+    "description": [
+      "Эпоха 1 открыла Доменную печь и Наковальню!",
+      "ТОЧНЫЙ КРАФТ Доменной печи (3×3): 5 железных слитков сверху и по бокам, Печь в центре, 3 Гладких камня снизу.",
+      "Доменная печь плавит руды в 2 раза быстрее, а Наковальня нужна для ремонта и объединения зачарований."
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_iron_ready"
+  ],
+  "tasks": {
+    "blast": {
+      "type": "theseus:item",
+      "title": "Доменная печь",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:blast_furnace"
+      },
+      "item": "minecraft:blast_furnace",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "anvil": {
+      "type": "theseus:item",
+      "title": "Наковальня",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:anvil"
+      },
+      "item": "minecraft:anvil",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

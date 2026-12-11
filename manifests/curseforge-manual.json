@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Create: Adapted",
+    "role": "Неофициальный порт Create под NeoForge 26.1.2 (внешние ассеты)",
+    "target_path": "mods/create-adapted-26.1.2-1.31-public-external-assets.jar",
+    "filename": "create-adapted-26.1.2-1.31-public-external-assets.jar",
+    "size": 11606209,
+    "sha256": "b87f00ce968b6b8751f6175fc3c75daad67db114cc11be5413a208803fc2a3c3",
+    "source": "CurseForge",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-adapted"
+  },
+  {
+    "name": "Create 6.0.10 (официальные ассеты)",
+    "role": "Текстуры и модели для Create: Adapted (кладётся в config/create-adapted/external-assets/)",
+    "target_path": "config/create-adapted/external-assets/create-1.21.1-6.0.10.jar",
+    "filename": "create-1.21.1-6.0.10.jar",
+    "size": 19123767,
+    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "source": "Modrinth",
+    "url": "https://modrinth.com/mod/create"
+  },
+  {
+    "name": "Mekanism (Version Locked)",
+    "role": "Неофициальный порт Mekanism под NeoForge 26.1.2",
+    "target_path": "mods/Mekanism-Version-Locked-26.1.2-2.11.jar",
+    "filename": "Mekanism-Version-Locked-26.1.2-2.11.jar",
+    "size": 25891905,
+    "sha256": "1cbde100532e555679509177992c77802379f74c5a8d97975c7b0212985835c0",
+    "source": "CurseForge",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-version-locked"
+  },
+  {
+    "name": "Mekanism Generators (Version Locked)",
+    "role": "Аддон генераторов, турбин, реакторов деления и термояда для Mekanism 26.1.2",
+    "target_path": "mods/MekanismGenerators-Version-Locked-26.1.2-1.4.jar",
+    "filename": "MekanismGenerators-Version-Locked-26.1.2-1.4.jar",
+    "size": 3045226,
+    "sha256": "b97bbc4ebdb334e287ab58a32b9fca1ab7823dccea1a755549a5f2037625a065",
+    "source": "CurseForge",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-generators-version-locked"
+  }
+]

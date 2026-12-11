@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:electron_tube"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/default.png",
+    "title": "Розовый кварц и Электронная лампа",
+    "subtitle": "Первая электроника сборки",
+    "description": [
+      "ТОЧНЫЙ РЕЦЕПТ:",
+      "1) Скрафти Розовый кварц (1 кварц Незера + 8 редстоуна вокруг).",
+      "2) Скрафти Наждачную бумагу (бумага + песок), возьми бумагу в одну руку, розовый кварц в другую и зажми ПКМ → Полированный розовый кварц.",
+      "3) Полированный кварц сверху + Железный лист снизу = Электронная лампа!"
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          285,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_brass"
+  ],
+  "tasks": {
+    "tube": {
+      "type": "theseus:item",
+      "title": "Электронная лампа",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:electron_tube"
+      },
+      "item": "create:electron_tube",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "40 опыта",
+      "xptype": "points",
+      "amount": 40
+    }
+  }
+}

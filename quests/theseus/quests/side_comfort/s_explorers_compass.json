@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "explorerscompass:explorerscompass"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Компас Исследователя",
+    "subtitle": "Поиск данжей, крепостей и 12 Глаз Энда",
+    "description": [
+      "В сборке десятки новых структур (Dungeons & Taverns, Structory, Moog's, Villages & Pillages).",
+      "Компас Исследователя ищет конкретные структуры по названию — позже он станет главным помощником в поиске 12 Глаз End Remastered!",
+      "ТОЧНЫЙ КРАФТ: 4 паутины по углам, 4 треснувших каменных кирпича по сторонам, Компас в центре."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          95,
+          190
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "s_natures_compass"
+  ],
+  "tasks": {
+    "ec": {
+      "type": "theseus:item",
+      "title": "Explorer's Compass",
+      "icon": {
+        "type": "theseus:item",
+        "item": "explorerscompass:explorerscompass"
+      },
+      "item": "explorerscompass:explorerscompass",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

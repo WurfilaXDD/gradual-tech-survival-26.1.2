@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:brass_casing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Латунный корпус",
+    "subtitle": "Мост к автоматизации Create, Oritech и Powah!",
+    "description": [
+      "КАК СДЕЛАТЬ: кликни ПКМ Слитком латуни по обтёсанному бревну.",
+      "ВАЖНО (наш датапак): Латунные корпуса нужны не только для умных машин Create, но и для крафта Ядер Oritech (Core 2) и Диэлектрических корпусов Powah! в Эпохе 3!"
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          285,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_brass"
+  ],
+  "tasks": {
+    "bc": {
+      "type": "theseus:item",
+      "title": "Латунный корпус",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:brass_casing"
+      },
+      "item": "create:brass_casing",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "45 опыта",
+      "xptype": "points",
+      "amount": 45
+    }
+  }
+}

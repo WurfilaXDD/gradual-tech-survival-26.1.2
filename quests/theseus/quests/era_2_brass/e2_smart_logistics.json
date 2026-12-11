@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:rotation_speed_controller"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Умная автоматика Create",
+    "subtitle": "Регулятор скорости, Механическая рука и фильтры",
+    "description": [
+      "• Регулятор скорости вращения (Rotation Speed Controller): ставится под Большую шестерню и позволяет выставить любые точные RPM от 1 до 256!",
+      "• Латунная воронка: имеет слот фильтра и выдаёт целые стаки.",
+      "• Механическая рука: перекладывает предметы между депо, конвейерами, крафтерами и горелками."
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          475,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_precision_mech"
+  ],
+  "tasks": {
+    "rsc": {
+      "type": "theseus:item",
+      "title": "Регулятор скорости",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:rotation_speed_controller"
+      },
+      "item": "create:rotation_speed_controller",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "arm": {
+      "type": "theseus:item",
+      "title": "Механическая рука",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:mechanical_arm"
+      },
+      "item": "create:mechanical_arm",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "bf": {
+      "type": "theseus:item",
+      "title": "Латунная воронка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:brass_funnel"
+      },
+      "item": "create:brass_funnel",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "50 опыта",
+      "xptype": "points",
+      "amount": 50
+    }
+  }
+}

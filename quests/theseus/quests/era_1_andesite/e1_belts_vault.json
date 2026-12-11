@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:belt_connector"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/default.png",
+    "title": "Конвейеры, Воронки и Хранилища",
+    "subtitle": "Настоящая фабричная логистика",
+    "description": [
+      "• Конвейер: поставь два Вала на одной линии и кликни по обоим Механическим ремнём (из 6 сушёной ламинарии).",
+      "• Андезитовая воронка (Funnel): забирает/выкладывает предметы на конвейер из сундуков.",
+      "• Хранилище предметов (Item Vault): мультиблок до 3×3×9 с огромным объёмом (отлично стыкуется с Tom's Simple Storage!)."
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          475,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_press"
+  ],
+  "tasks": {
+    "belt": {
+      "type": "theseus:item",
+      "title": "Механический ремень",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:belt_connector"
+      },
+      "item": "create:belt_connector",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "funnel": {
+      "type": "theseus:item",
+      "title": "Андезитовая воронка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:andesite_funnel"
+      },
+      "item": "create:andesite_funnel",
+      "amount": 2,
+      "collection": "automatic"
+    },
+    "vault": {
+      "type": "theseus:item",
+      "title": "Хранилище предметов",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:item_vault"
+      },
+      "item": "create:item_vault",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

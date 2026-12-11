@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "primity:flint_shovel"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Кремнёвая лопата (по желанию)",
+    "subtitle": "Быстрая копка гравия и глины",
+    "description": [
+      "Хочешь копать гравий и глину быстрее прямо на старте?",
+      "КРАФТ в инвентаре 2×2 (верстак не нужен):",
+      "1) Положи 1 кремень в любой слот → получишь Навершие лопаты.",
+      "2) Положи Навершие лопаты сверху + 1 палку снизу → Кремнёвая лопата."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          190,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_flint"
+  ],
+  "tasks": {
+    "shovel": {
+      "type": "theseus:item",
+      "title": "Кремнёвая лопата",
+      "icon": {
+        "type": "theseus:item",
+        "item": "primity:flint_shovel"
+      },
+      "item": "primity:flint_shovel",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "15 опыта",
+      "xptype": "points",
+      "amount": 15
+    }
+  }
+}

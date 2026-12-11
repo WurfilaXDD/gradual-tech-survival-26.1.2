@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:chemical_crystallizer"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Химический завод: Упятерение руд (×5)",
+    "subtitle": "Высший пилотаж химической инженерии",
+    "description": [
+      "Максимум отдачи с каждой жилы руды!",
+      "Цепочка: Серная кислота → Chemical Dissolution Chamber (растворяет руду в шлам) → Chemical Washer (промывает водой) → Chemical Crystallizer (кристаллы) → Chemical Injection Chamber (хлороводород) → линия ×3 = 5 слитков из 1 руды!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          380,
+          -55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_ore_3x"
+  ],
+  "tasks": {
+    "diss": {
+      "type": "theseus:item",
+      "title": "Chemical Dissolution Chamber",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:chemical_dissolution_chamber"
+      },
+      "item": "mekanism:chemical_dissolution_chamber",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "wash": {
+      "type": "theseus:item",
+      "title": "Chemical Washer",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:chemical_washer"
+      },
+      "item": "mekanism:chemical_washer",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "crys": {
+      "type": "theseus:item",
+      "title": "Chemical Crystallizer",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:chemical_crystallizer"
+      },
+      "item": "mekanism:chemical_crystallizer",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "120 опыта",
+      "xptype": "points",
+      "amount": 120
+    }
+  }
+}

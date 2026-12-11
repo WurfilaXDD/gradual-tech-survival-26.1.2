@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:dragon_head"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "ФИНАЛ: Врата в Истинный Энд",
+    "subtitle": "Покори Nullscape и победи Дракона Края!",
+    "description": [
+      "Вставь все 12 уникальных Глаз End Remastered в рамку портала крепости и шагни в переработанный Энд (мод Nullscape)!",
+      "Победи Дракона Края вместе с другом и исследуй кристальные острова Энда.",
+      "Поздравляем! Вы прошли всю технологическую лестницу Gradual Tech Survival — от кремня и костра до термоядерного синтеза и Энда!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          770,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_end_eyes"
+  ],
+  "tasks": {
+    "end": {
+      "type": "theseus:changed_dimension",
+      "title": "Войти в измерение Энд",
+      "from": "minecraft:overworld",
+      "to": "minecraft:the_end"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "500 опыта",
+      "xptype": "points",
+      "amount": 500
+    }
+  }
+}

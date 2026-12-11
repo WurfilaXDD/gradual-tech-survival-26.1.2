@@ -1,0 +1,82 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:railway_casing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Железная дорога и Поезда Create",
+    "subtitle": "Главная логистика вместо Waystones!",
+    "description": [
+      "В сборке нет телепортов Waystones — именно ПОЕЗДА связывают твои базы, шахты и даже портал в Незер!",
+      "1) Сделай Крепкие листы (Sturdy Sheet): обсидиановая пыль из Дробильных колёс → облей лавой через Дозатор (Spout) → сожми Прессом 2 раза.",
+      "2) Крепкий лист + Латунный корпус = Железнодорожный корпус (Railway Casing).",
+      "3) Проложи Рельсы, поставь Станцию, переключи её в режим сборки и собери свой первый поезд с Пультом управления!"
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          380,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_crafters_crushers"
+  ],
+  "tasks": {
+    "track": {
+      "type": "theseus:item",
+      "title": "Рельсы поезда",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:track"
+      },
+      "item": "create:track",
+      "amount": 32,
+      "collection": "automatic"
+    },
+    "rc": {
+      "type": "theseus:item",
+      "title": "Железнодорожный корпус",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:railway_casing"
+      },
+      "item": "create:railway_casing",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "st": {
+      "type": "theseus:item",
+      "title": "Станция поезда",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:track_station"
+      },
+      "item": "create:track_station",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "ctrl": {
+      "type": "theseus:item",
+      "title": "Пульт управления поездом",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:controls"
+      },
+      "item": "create:controls",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "75 опыта",
+      "xptype": "points",
+      "amount": 75
+    }
+  }
+}

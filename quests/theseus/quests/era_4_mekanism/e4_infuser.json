@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:metallurgic_infuser"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Осмий и Металлургический наполнитель",
+    "subtitle": "Первый станок Mekanism (склейка с Oritech + Powah!)",
+    "description": [
+      "Добро пожаловать в финальную технологическую эпоху!",
+      "1) Накопай Осмиевую руду (голубоватая руда под землёй) и переплавь 16 слитков.",
+      "2) РЕЦЕПТ НАШЕГО ДАТАПАКА: для крафта Metallurgic Infuser нужны Мотор Oritech + Диэлектрический корпус Powah! + Единая Сталь + Осмий (смотри точный шаблон в JEI).",
+      "Наполнитель — сердце Mekanism: в него загружается редстоун/уголь/алмаз в левый жёлтый слот для пропитки металлов!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_mekanism_gate"
+  ],
+  "tasks": {
+    "osm": {
+      "type": "theseus:item",
+      "title": "Слиток осмия",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:ingot_osmium"
+      },
+      "item": "mekanism:ingot_osmium",
+      "amount": 16,
+      "collection": "automatic"
+    },
+    "inf": {
+      "type": "theseus:item",
+      "title": "Металлургический наполнитель",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:metallurgic_infuser"
+      },
+      "item": "mekanism:metallurgic_infuser",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "80 опыта",
+      "xptype": "points",
+      "amount": 80
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:qio_drive_array"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Квантовая сеть QIO",
+    "subtitle": "Межпространственное хранилище миллионов предметов",
+    "description": [
+      "Хай-тек замена обычным сундукам! Поставь QIO Drive Array, вставь диск (QIO Drive), задай частоту — и получи доступ ко всем ресурсам через QIO Dashboard (или карманный Portable QIO Dashboard из любого измерения!)."
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          285,
+          55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_steel_casing"
+  ],
+  "tasks": {
+    "arr": {
+      "type": "theseus:item",
+      "title": "QIO Drive Array",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:qio_drive_array"
+      },
+      "item": "mekanism:qio_drive_array",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "dash": {
+      "type": "theseus:item",
+      "title": "QIO Dashboard",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:qio_dashboard"
+      },
+      "item": "mekanism:qio_dashboard",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "drv": {
+      "type": "theseus:item",
+      "title": "QIO Drive",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:qio_drive_base"
+      },
+      "item": "mekanism:qio_drive_base",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "100 опыта",
+      "xptype": "points",
+      "amount": 100
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:blaze_burner"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Охота на Сполохов и Горелка",
+    "subtitle": "Жар для выплавки Латуни и Паровых котлов",
+    "description": [
+      "1) Скрафти Пустую горелку сполоха (4 железных листа вокруг адского камня).",
+      "2) В Крепости Незера кликни Пустой горелкой ПКМ по живому СПОЛОХУ (или по его спавнеру) — сполох окажется внутри!",
+      "3) Ставь Горелку прямо ПОД Чашу миксера и подкидывай уголь/брёвна/лаву, чтобы получить жар.",
+      "Совет: поймай сразу несколько горелок — они пригодятся и для Парового котла!"
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          95,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_enter_nether"
+  ],
+  "tasks": {
+    "burner": {
+      "type": "theseus:item",
+      "title": "Горелка сполоха",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:blaze_burner"
+      },
+      "item": "create:blaze_burner",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "50 опыта",
+      "xptype": "points",
+      "amount": 50
+    }
+  }
+}

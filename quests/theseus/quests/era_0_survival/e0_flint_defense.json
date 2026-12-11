@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "primity:flint_sword"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Первая защита: Меч и Баклер",
+    "subtitle": "Самооборона без единого слитка железа",
+    "description": [
+      "Первая ночь в этой сборке опасна — сделай кремнёвый меч и деревянный щит-баклер.",
+      "ТОЧНЫЙ КРАФТ Меча: 2 кремня столбиком → Кремнёвое лезвие; лезвие сверху + палка снизу.",
+      "ТОЧНЫЙ КРАФТ Баклера (на верстаке 3×3): 6 досок — [Д _ Д] / [Д Д Д] / [_ Д _]."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          380,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_crafting_table"
+  ],
+  "tasks": {
+    "sword": {
+      "type": "theseus:item",
+      "title": "Кремнёвый меч",
+      "icon": {
+        "type": "theseus:item",
+        "item": "primity:flint_sword"
+      },
+      "item": "primity:flint_sword",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "buckler": {
+      "type": "theseus:item",
+      "title": "Деревянный баклер",
+      "icon": {
+        "type": "theseus:item",
+        "item": "primity:buckler"
+      },
+      "item": "primity:buckler",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:atomic_forge"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Атомная кузня и Эндер-лазер",
+    "subtitle": "Топовые сплавы: Fluxite, Adamant, Duratium",
+    "description": [
+      "Самый эффектный мультиблок Oritech!",
+      "КАК ПОСТРОИТЬ: построй Atomic Forge, а на расстоянии нескольких блоков напротив поставь Enderic Laser, направленный прямо в кузню, и подай на лазер мощную энергию.",
+      "Атомная кузня открывает Fluxite, Duratium, Processing Unit и высокоуровневые апгрейды!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          475,
+          45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_assembler",
+    "e3_oil_refinery"
+  ],
+  "tasks": {
+    "af": {
+      "type": "theseus:item",
+      "title": "Atomic Forge",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:atomic_forge"
+      },
+      "item": "oritech:atomic_forge",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "laser": {
+      "type": "theseus:item",
+      "title": "Enderic Laser",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:enderic_laser"
+      },
+      "item": "oritech:enderic_laser",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "95 опыта",
+      "xptype": "points",
+      "amount": 95
+    }
+  }
+}

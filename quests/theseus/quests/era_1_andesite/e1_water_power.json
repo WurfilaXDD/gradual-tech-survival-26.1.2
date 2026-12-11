@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:water_wheel"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Первая энергия: Водяные колёса",
+    "subtitle": "Кинетическая энергия (SU и RPM)",
+    "description": [
+      "Механизмам Create нужно вращение! Построй первый генератор на Водяных колёсах:",
+      "• Поставь Водяные колёса (или Большое водяное колесо — оно в 2 раза мощнее!) и пусти поток воды вдоль их лопастей.",
+      "• Передавай вращение Валами (Shaft) и Шестернями (Cogwheel).",
+      "• ХИТРОСТЬ: большая шестерня, вращающая малую, УДВАИВАЕТ скорость (RPM)!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          285,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_andesite_casing"
+  ],
+  "tasks": {
+    "wheel": {
+      "type": "theseus:item",
+      "title": "Водяное колесо",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:water_wheel"
+      },
+      "item": "create:water_wheel",
+      "amount": 2,
+      "collection": "automatic"
+    },
+    "shaft": {
+      "type": "theseus:item",
+      "title": "Валы",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:shaft"
+      },
+      "item": "create:shaft",
+      "amount": 8,
+      "collection": "automatic"
+    },
+    "cog": {
+      "type": "theseus:item",
+      "title": "Шестерни",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:cogwheel"
+      },
+      "item": "create:cogwheel",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

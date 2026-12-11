@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "primity:flint_pickaxe"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Кремнёвая кирка (на верстаке 3×3!)",
+    "subtitle": "Путь к камню, углю и меди",
+    "description": [
+      "В отличие от топора, навершие кирки требует верстак 3×3.",
+      "ТОЧНЫЙ КРАФТ:",
+      "1) Выложи 3 кремня в ГОРИЗОНТАЛЬНЫЙ РЯД на верстаке → Навершие кирки (Flint Pickaxe Head).",
+      "2) Положи Навершие кирки сверху + 1 палку снизу → Кремнёвая кирка.",
+      "Теперь спускайся за булыжником, углём и первой медью!"
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          475,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_crafting_table"
+  ],
+  "tasks": {
+    "pick": {
+      "type": "theseus:item",
+      "title": "Кремнёвая кирка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "primity:flint_pickaxe"
+      },
+      "item": "primity:flint_pickaxe",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

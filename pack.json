@@ -1,0 +1,14 @@
+{
+  "name": "Gradual Tech Survival",
+  "version": "1.2.5",
+  "minecraft": "26.1.2",
+  "neoforge": "26.1.2.130",
+  "summary": "Поэтапная техно-выживальческая сборка для коопа: Primity → Create → Oritech + Powah! → Mekanism + End Remastered с хардлоками Chapters 2.6 и 82 квестами Theseus.",
+  "mods_total": 95,
+  "modrinth_mods": 92,
+  "curseforge_ports": 3,
+  "shaders": 2,
+  "quests": 82,
+  "chapters": 6,
+  "datapack_format": 101
+}

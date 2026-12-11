@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "powah:energizing_orb"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Энергизирующая сфера Powah!",
+    "subtitle": "Открывает тиры Hardened → Blazing → Nitro",
+    "description": [
+      "КАК ПОСТРОИТЬ:",
+      "1) Поставь Energizing Orb на землю.",
+      "2) Рядом (в радиусе 4 блоков) поставь 2+ Energizing Rod, подключённых к электросети — они сами наведутся лазером на сферу!",
+      "3) Закидывай в сферу слитки железа + золота → получишь Energized Steel для более мощных генераторов и реакторов Powah!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          285,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_powah_gen"
+  ],
+  "tasks": {
+    "orb": {
+      "type": "theseus:item",
+      "title": "Energizing Orb",
+      "icon": {
+        "type": "theseus:item",
+        "item": "powah:energizing_orb"
+      },
+      "item": "powah:energizing_orb",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "rod": {
+      "type": "theseus:item",
+      "title": "Energizing Rod (Basic)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "powah:energizing_rod_basic"
+      },
+      "item": "powah:energizing_rod_basic",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "70 опыта",
+      "xptype": "points",
+      "amount": 70
+    }
+  }
+}

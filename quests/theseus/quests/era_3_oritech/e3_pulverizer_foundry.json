@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:foundry"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Измельчитель и Литейная печь",
+    "subtitle": "Первые мультиблочные цеха Oritech",
+    "description": [
+      "Построй два базовых мультиблока Oritech (не забудь обложить их Machine Core и подвести энергию!):",
+      "• Pulverizer (Измельчитель) — дробит руды и уголь в пыль.",
+      "• Foundry (Литейная печь) — сплавляет металлы! Именно здесь выплавляется Единая Сталь (дешёвый крафт стали в верстаке отключён нашим датапаком!)."
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          285,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_cores",
+    "e3_powah_gen"
+  ],
+  "tasks": {
+    "pulv": {
+      "type": "theseus:item",
+      "title": "Pulverizer",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:pulverizer"
+      },
+      "item": "oritech:pulverizer",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "foundry": {
+      "type": "theseus:item",
+      "title": "Foundry (Литейная)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:foundry"
+      },
+      "item": "oritech:foundry",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "75 опыта",
+      "xptype": "points",
+      "amount": 75
+    }
+  }
+}

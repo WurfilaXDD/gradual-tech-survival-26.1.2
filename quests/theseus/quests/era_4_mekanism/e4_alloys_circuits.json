@@ -1,0 +1,61 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:basic_control_circuit"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Сплавы и Схемы управления",
+    "subtitle": "Базовая электроника Mekanism",
+    "description": [
+      "В Металлургическом наполнителе пропитай редстоуном:",
+      "• Железо + Редстоун → Пропитанный сплав (Infused Alloy).",
+      "• Осмий + Редстоун → Базовая схема управления (Basic Control Circuit).",
+      "• Медь + Олово → Бронза (единственная бронза в сборке!).",
+      "СОВЕТ: прогоняй редстоун и алмазы через Обогатитель (Enrichment Chamber) — получишь Обогащённый редстоун, который даёт в 8 раз больше заряда!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          95,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_infuser"
+  ],
+  "tasks": {
+    "alloy": {
+      "type": "theseus:item",
+      "title": "Пропитанный сплав",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:alloy_infused"
+      },
+      "item": "mekanism:alloy_infused",
+      "amount": 8,
+      "collection": "automatic"
+    },
+    "circ": {
+      "type": "theseus:item",
+      "title": "Базовая схема управления",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:basic_control_circuit"
+      },
+      "item": "mekanism:basic_control_circuit",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "75 опыта",
+      "xptype": "points",
+      "amount": 75
+    }
+  }
+}

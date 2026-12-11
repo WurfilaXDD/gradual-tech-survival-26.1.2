@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:motor"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Электромотор Oritech (Склейка!)",
+    "subtitle": "Связанный рецепт Create + Primity + Oritech",
+    "description": [
+      "РЕЦЕПТ НАШЕГО ДАТАПАКА: дешёвый крафт мотора усложнён для честной прогрессии!",
+      "Для ручного крафта Мотора Oritech нужны: Точный механизм Create + Чугунные слитки Primity + Никель + Магнитная катушка (точный шаблон в JEI).",
+      "СОВЕТ: как только построишь Сборщик (Assembler), он будет делать сразу 2 Мотора из 1 Точного механизма (с единой сталью вместо чугуна)!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          95,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_nickel_coil"
+  ],
+  "tasks": {
+    "motor": {
+      "type": "theseus:item",
+      "title": "Мотор Oritech",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:motor"
+      },
+      "item": "oritech:motor",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "60 опыта",
+      "xptype": "points",
+      "amount": 60
+    }
+  }
+}

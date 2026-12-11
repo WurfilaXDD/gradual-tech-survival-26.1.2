@@ -1,0 +1,91 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:mekasuit_bodyarmor"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "Силовая броня MekaSuit",
+    "subtitle": "Почти абсолютная неуязвимость перед Эндом",
+    "description": [
+      "Скрафти полный комплект MekaSuit из Полония и HDPE + Атомный разборщик.",
+      "Установи модули в Modification Station (полёт, защита от радиации, автокормление) — в этой броне и с полным зарядом энергии можно смело идти на штурм Энда!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          570,
+          -55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_sps"
+  ],
+  "tasks": {
+    "h": {
+      "type": "theseus:item",
+      "title": "MekaSuit Helmet",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:mekasuit_helmet"
+      },
+      "item": "mekanism:mekasuit_helmet",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "c": {
+      "type": "theseus:item",
+      "title": "MekaSuit Bodyarmor",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:mekasuit_bodyarmor"
+      },
+      "item": "mekanism:mekasuit_bodyarmor",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "l": {
+      "type": "theseus:item",
+      "title": "MekaSuit Pants",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:mekasuit_pants"
+      },
+      "item": "mekanism:mekasuit_pants",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "b": {
+      "type": "theseus:item",
+      "title": "MekaSuit Boots",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:mekasuit_boots"
+      },
+      "item": "mekanism:mekasuit_boots",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "ad": {
+      "type": "theseus:item",
+      "title": "Atomic Disassembler",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:atomic_disassembler"
+      },
+      "item": "mekanism:atomic_disassembler",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "250 опыта",
+      "xptype": "points",
+      "amount": 250
+    }
+  }
+}

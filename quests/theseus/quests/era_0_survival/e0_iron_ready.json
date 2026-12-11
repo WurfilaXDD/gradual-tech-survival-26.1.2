@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:iron_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/octagons.png",
+    "title": "ВРАТА ЭПОХИ 1: Настоящее Железо",
+    "subtitle": "Снимает хардлок Эпохи 1 на всю команду!",
+    "description": [
+      "Переплавь чугун в 16 настоящих слитков железа — это завершает каменный век!",
+      "ЧТО АВТОМАТИЧЕСКИ ОТКРОЕТСЯ (Chapters):",
+      "• Доменная печь (плавит руды в 2 раза быстрее!), Наковальня и Стол зачарований.",
+      "• Алмазная броня и алмазные инструменты.",
+      "• Весь базовый Create (андезитовый сплав, валы, шестерёнки, водяные колёса, ветряки, пресс, миксер, пила, бур и медная гидравлика). До этого весь Create полностью скрыт!",
+      "Переходи в главу «Эпоха 1: Сплавы, Алмазы и Create»!"
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          765,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_cast_iron"
+  ],
+  "tasks": {
+    "iron": {
+      "type": "theseus:item",
+      "title": "Слитки железа",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:iron_ingot"
+      },
+      "item": "minecraft:iron_ingot",
+      "amount": 16,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "60 опыта",
+      "xptype": "points",
+      "amount": 60
+    },
+    "unlock_stage": {
+      "type": "theseus:command",
+      "title": "Открыть Эпоху 1 (Алмазы, Доменная печь, Андезитовый Create)",
+      "command": "chapters add @a gradual_tech:era_1"
+    }
+  },
+  "settings": {
+    "auto_claim_rewards": true,
+    "unlock_notification": true
+  }
+}

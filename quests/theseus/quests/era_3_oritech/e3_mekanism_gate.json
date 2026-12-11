@@ -1,0 +1,82 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:machine_core_3"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/octagons.png",
+    "title": "ВРАТА ЭПОХИ 4: Допуск к Mekanism и Энду",
+    "subtitle": "Снимает финальный хардлок Эпохи 4 на всю команду!",
+    "description": [
+      "Твои заводы Oritech и энергосеть Powah! работают на полную мощность!",
+      "Собери финальный комплект для постройки первых машин Mekanism: 4 Мотора Oritech, 4 Ядра 3-го тира и 4 Диэлектрических корпуса Powah!.",
+      "ЧТО АВТОМАТИЧЕСКИ ОТКРОЕТСЯ (Chapters):",
+      "• Весь MEKANISM (химия, переработка руд ×5, QIO-хранилище, Digital Miner, MekaSuit).",
+      "• Весь MEKANISM GENERATORS (Ядерный реактор, Турбина, Термоядерный реактор).",
+      "• Измерение ЭНД (после сбора 12 Глаз End Remastered)!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          585,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_atomic_laser"
+  ],
+  "tasks": {
+    "motor": {
+      "type": "theseus:item",
+      "title": "Мотор Oritech",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:motor"
+      },
+      "item": "oritech:motor",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "core3": {
+      "type": "theseus:item",
+      "title": "Machine Core 3",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:machine_core_3"
+      },
+      "item": "oritech:machine_core_3",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "dc": {
+      "type": "theseus:item",
+      "title": "Dielectric Casing",
+      "icon": {
+        "type": "theseus:item",
+        "item": "powah:dielectric_casing"
+      },
+      "item": "powah:dielectric_casing",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "150 опыта",
+      "xptype": "points",
+      "amount": 150
+    },
+    "unlock_stage": {
+      "type": "theseus:command",
+      "title": "Открыть Эпоху 4 (Mekanism, Реакторы и Энд)",
+      "command": "chapters add @a gradual_tech:era_4"
+    }
+  },
+  "settings": {
+    "auto_claim_rewards": true,
+    "unlock_notification": true
+  }
+}

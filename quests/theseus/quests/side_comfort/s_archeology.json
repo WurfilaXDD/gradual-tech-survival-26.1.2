@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betterarcheology:archeology_table"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Древняя археология",
+    "subtitle": "Раскопки артефактов и тотемов",
+    "description": [
+      "В руинах и подземельях встречается подозрительный песок, гравий и земля (Better Archeology).",
+      "Расчищай их Железной кисточкой, находи Неопознанные артефакты и изучай их на Столе археолога — можно найти уникальные чары и тотемы!"
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          190,
+          190
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "s_explorers_compass"
+  ],
+  "tasks": {
+    "table": {
+      "type": "theseus:item",
+      "title": "Стол археолога",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betterarcheology:archeology_table"
+      },
+      "item": "betterarcheology:archeology_table",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "brush": {
+      "type": "theseus:item",
+      "title": "Железная кисть",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betterarcheology:iron_brush"
+      },
+      "item": "betterarcheology:iron_brush",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

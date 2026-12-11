@@ -1,0 +1,13 @@
+{
+  "namespaces": [
+    "mekanism",
+    "mekanismgenerators"
+  ],
+  "fluid_namespaces": [
+    "mekanism",
+    "mekanismgenerators"
+  ],
+  "dimensions": [
+    "minecraft:the_end"
+  ]
+}

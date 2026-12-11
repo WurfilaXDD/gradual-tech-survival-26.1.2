@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Алмазное снаряжение и Чары",
+    "subtitle": "Подготовка к опасному Незеру",
+    "description": [
+      "Хардлок на алмазы и Стол зачарований снят! Спускайся на глубокие уровни (Y = -54..-59).",
+      "Выкуй Алмазную кирку (нужна для обсидиана), алмазный нагрудник и поставь Стол зачарований.",
+      "Впереди Незер с модом Incendium — хорошая броня и зачарования спасут жизнь (особенно в хардкоре!)."
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          570,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_fan_mill"
+  ],
+  "tasks": {
+    "dpick": {
+      "type": "theseus:item",
+      "title": "Алмазная кирка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:diamond_pickaxe"
+      },
+      "item": "minecraft:diamond_pickaxe",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "dchest": {
+      "type": "theseus:item",
+      "title": "Алмазный нагрудник",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:diamond_chestplate"
+      },
+      "item": "minecraft:diamond_chestplate",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "ench": {
+      "type": "theseus:item",
+      "title": "Стол зачарований",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:enchanting_table"
+      },
+      "item": "minecraft:enchanting_table",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "55 опыта",
+      "xptype": "points",
+      "amount": 55
+    }
+  }
+}

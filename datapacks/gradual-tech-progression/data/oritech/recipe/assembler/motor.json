@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "oritech:assembler",
+  "itemInputs": [
+    "#c:ingots/nickel",
+    "#c:ingots/steel",
+    "create:precision_mechanism",
+    "oritech:magnetic_coil"
+  ],
+  "itemResults": [
+    {
+      "count": 2,
+      "id": "oritech:motor"
+    }
+  ],
+  "time": 24
+}

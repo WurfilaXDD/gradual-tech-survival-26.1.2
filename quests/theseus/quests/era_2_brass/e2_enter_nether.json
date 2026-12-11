@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:netherrack"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Высадка в Незер (Incendium)",
+    "subtitle": "Первый шаг в огненное измерение",
+    "description": [
+      "Зажигай портал и шагай в Незер!",
+      "ВАЖНО: в сборке стоит Incendium — Незер стал намного масштабнее и опаснее. Возьми с собой:",
+      "• Запас очищенной воды (в Незере жарко — Homeostatic!).",
+      "• Один элемент золотой брони (чтобы пиглины не агрились).",
+      "• Главная цель похода: найти Крепость Незера (используй Компас Исследователя!), сполохов и кварц."
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_nether_gate"
+  ],
+  "tasks": {
+    "nether": {
+      "type": "theseus:changed_dimension",
+      "title": "Войти в Незер",
+      "from": "minecraft:overworld",
+      "to": "minecraft:the_nether"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "50 опыта",
+      "xptype": "points",
+      "amount": 50
+    }
+  }
+}

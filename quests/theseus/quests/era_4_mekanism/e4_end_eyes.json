@@ -1,0 +1,85 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "endrem:old_eye"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "12 Древних Глаз (End Remastered)",
+    "subtitle": "Обычные Очи Края здесь не работают!",
+    "description": [
+      "Чтобы активировать портал в Энд, нужно вставить 12 РАЗНЫХ уникальных Глаз из мода End Remastered!",
+      "Где искать (используй Компас Исследователя):",
+      "• Old Eye — Пустынная пирамида; Cold Eye — Иглу; Lost Eye — Шахты;",
+      "• Nether Eye — Крепость Незера; Black Eye — Затонувшие корабли; Rogue Eye — Храм в джунглях;",
+      "• Evil Eye — Торговля с клериком; Guardian Eye — Древний страж; Wither Eye — Визер; Witch Eye — Ведьма и др.",
+      "Собери минимум 4 стартовых Глаза для этого квеста — и продолжи охоту до 12 штук!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          670,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_fusion",
+    "e4_mekasuit"
+  ],
+  "tasks": {
+    "e1": {
+      "type": "theseus:item",
+      "title": "Old Eye (Пирамида)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "endrem:old_eye"
+      },
+      "item": "endrem:old_eye",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "e2": {
+      "type": "theseus:item",
+      "title": "Nether Eye (Крепость Незера)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "endrem:nether_eye"
+      },
+      "item": "endrem:nether_eye",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "e3": {
+      "type": "theseus:item",
+      "title": "Cold Eye (Иглу)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "endrem:cold_eye"
+      },
+      "item": "endrem:cold_eye",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "e4": {
+      "type": "theseus:item",
+      "title": "Lost Eye (Шахты)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "endrem:lost_eye"
+      },
+      "item": "endrem:lost_eye",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "200 опыта",
+      "xptype": "points",
+      "amount": 200
+    }
+  }
+}

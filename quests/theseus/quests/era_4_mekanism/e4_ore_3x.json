@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:purification_chamber"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Утроение руд (×3)",
+    "subtitle": "Электролизер + Очистка + Дробитель + Обогатитель",
+    "description": [
+      "Собери первую индустриальную линию переработки руд Mekanism:",
+      "1) Разлагай воду в Электролитическом сепараторе на Водород и Кислород.",
+      "2) Подавай Кислород в Purification Chamber → получай осколки → Crusher → Enrichment Chamber → плавка = 3 слитка из каждой руды!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          285,
+          -55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_steel_casing"
+  ],
+  "tasks": {
+    "enr": {
+      "type": "theseus:item",
+      "title": "Enrichment Chamber",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:enrichment_chamber"
+      },
+      "item": "mekanism:enrichment_chamber",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "cr": {
+      "type": "theseus:item",
+      "title": "Crusher",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:crusher"
+      },
+      "item": "mekanism:crusher",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "pur": {
+      "type": "theseus:item",
+      "title": "Purification Chamber",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:purification_chamber"
+      },
+      "item": "mekanism:purification_chamber",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "95 опыта",
+      "xptype": "points",
+      "amount": 95
+    }
+  }
+}

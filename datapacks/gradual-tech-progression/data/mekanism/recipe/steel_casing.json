@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "oritech:machine_core_3",
+    "G": "#c:glass_blocks/cheap",
+    "O": "#c:ingots/osmium",
+    "S": "#c:ingots/steel"
+  },
+  "pattern": [
+    "SGS",
+    "GCG",
+    "SOS"
+  ],
+  "result": {
+    "id": "mekanism:steel_casing"
+  }
+}

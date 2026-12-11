@@ -1,0 +1,83 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "cookingforblockheads:cooking_table"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Многоблочная кухня",
+    "subtitle": "Холодильник + Духовка + Раковина + Стол",
+    "description": [
+      "Построй полноценную многоблочную кухню! Поставь вплотную друг к другу (или соедини Кухонным полом):",
+      "• Кухонный стол (Cooking Table) — главный интерфейс готовки.",
+      "• Холодильник (Fridge) — 2 холодильника друг на друге образуют большой двойной!",
+      "• Духовка (Oven) — сама поджаривает ингредиенты из рецептов.",
+      "• Раковина (Sink) — бесконечный источник воды прямо в кухне!"
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          315,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "s_kitchen_book"
+  ],
+  "tasks": {
+    "table": {
+      "type": "theseus:item",
+      "title": "Кухонный стол",
+      "icon": {
+        "type": "theseus:item",
+        "item": "cookingforblockheads:cooking_table"
+      },
+      "item": "cookingforblockheads:cooking_table",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "fridge": {
+      "type": "theseus:item",
+      "title": "Холодильник",
+      "icon": {
+        "type": "theseus:item",
+        "item": "cookingforblockheads:fridge"
+      },
+      "item": "cookingforblockheads:fridge",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "oven": {
+      "type": "theseus:item",
+      "title": "Духовка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "cookingforblockheads:oven"
+      },
+      "item": "cookingforblockheads:oven",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "sink": {
+      "type": "theseus:item",
+      "title": "Раковина",
+      "icon": {
+        "type": "theseus:item",
+        "item": "cookingforblockheads:sink"
+      },
+      "item": "cookingforblockheads:sink",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "50 опыта",
+      "xptype": "points",
+      "amount": 50
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:jetpack"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Дроны-курьеры и Джетпак",
+    "subtitle": "Воздушная логистика и полёт",
+    "description": [
+      "• Drone Port: автоматический дрон летает по небу между двумя портами на огромные расстояния и возит ресурсы с дальних шахт!",
+      "• Jetpack Oritech: заправляется топливом/энергией и даёт свободу полёта при строительстве огромных заводов!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          475,
+          135
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_oil_refinery"
+  ],
+  "tasks": {
+    "drone": {
+      "type": "theseus:item",
+      "title": "Drone Port",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:drone_port"
+      },
+      "item": "oritech:drone_port",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "jp": {
+      "type": "theseus:item",
+      "title": "Jetpack",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:jetpack"
+      },
+      "item": "oritech:jetpack",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "75 опыта",
+      "xptype": "points",
+      "amount": 75
+    }
+  }
+}

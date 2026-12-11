@@ -1,0 +1,80 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanismgenerators:turbine_rotor"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Индустриальная паровая турбина",
+    "subtitle": "Миллионы FE/t из ядерного пара",
+    "description": [
+      "Направляй горячий пар из Ядерного реактора в мультиблочную Паровую турбину (минимум 5×5×5: Turbine Casing, в центре колонна Turbine Rotor с лопастями Turbine Blade, сверху Rotational Complex + Electromagnetic Coils + Saturating Condensers).",
+      "Конденсаторы превратят пар обратно в воду — замкни её обратно в реактор!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          475,
+          55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_fission"
+  ],
+  "tasks": {
+    "tc": {
+      "type": "theseus:item",
+      "title": "Turbine Casing",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:turbine_casing"
+      },
+      "item": "mekanismgenerators:turbine_casing",
+      "amount": 24,
+      "collection": "automatic"
+    },
+    "tr": {
+      "type": "theseus:item",
+      "title": "Turbine Rotor",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:turbine_rotor"
+      },
+      "item": "mekanismgenerators:turbine_rotor",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "tb": {
+      "type": "theseus:item",
+      "title": "Turbine Blade",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:turbine_blade"
+      },
+      "item": "mekanismgenerators:turbine_blade",
+      "amount": 8,
+      "collection": "automatic"
+    },
+    "rc": {
+      "type": "theseus:item",
+      "title": "Rotational Complex",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:rotational_complex"
+      },
+      "item": "mekanismgenerators:rotational_complex",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "160 опыта",
+      "xptype": "points",
+      "amount": 160
+    }
+  }
+}

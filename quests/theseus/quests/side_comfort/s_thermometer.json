@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "homeostatic:thermometer"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hearts.png",
+    "title": "Времена года и Термометр",
+    "subtitle": "Ecliptic Seasons + Homeostatic",
+    "description": [
+      "В мире сменяются 4 сезона: зимой температура падает и урожай на улице не растёт, а летом в пустыне легко перегреться.",
+      "ТОЧНЫЙ КРАФТ Термометра: железный самородок сверху, редстоун в центре, железный слиток снизу.",
+      "СОВЕТ: положи Термометр вместе со своим шлемом на верстак — встроишь датчик температуры прямо в интерфейс!"
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          285,
+          190
+        ]
+      }
+    }
+  },
+  "dependencies": [],
+  "tasks": {
+    "therm": {
+      "type": "theseus:item",
+      "title": "Термометр",
+      "icon": {
+        "type": "theseus:item",
+        "item": "homeostatic:thermometer"
+      },
+      "item": "homeostatic:thermometer",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

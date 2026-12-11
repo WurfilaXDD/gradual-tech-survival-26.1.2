@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:deployer"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Деплойер — механический сборщик",
+    "subtitle": "Руки автоматизированной сборочной линии",
+    "description": [
+      "Скрафти Латунную руку (Brass Hand из латунных листов и андезитового сплава) и встрой её в Деплойер (с электронной лампой и андезитовым корпусом).",
+      "Деплойер умеет кликать предметом, который ты дашь ему в руку, по предметам на конвейере под ним!"
+    ],
+    "groups": {
+      "Эпоха 2: Незер, Латунь и Поезда": {
+        "position": [
+          380,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e2_electron_tube",
+    "e2_brass_casing"
+  ],
+  "tasks": {
+    "dep": {
+      "type": "theseus:item",
+      "title": "Деплойер",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:deployer"
+      },
+      "item": "create:deployer",
+      "amount": 2,
+      "collection": "automatic"
+    },
+    "hand": {
+      "type": "theseus:item",
+      "title": "Латунная рука",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:brass_hand"
+      },
+      "item": "create:brass_hand",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "45 опыта",
+      "xptype": "points",
+      "amount": 45
+    }
+  }
+}

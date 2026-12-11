@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:stick"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Первые палки из листвы",
+    "subtitle": "Добыча дерева без инструментов",
+    "description": [
+      "Голой рукой ствол дерева сломать нельзя (мод Primity).",
+      "Ломай рукой ЛИСТВУ деревьев (или сухие кусты) — с неё выпадают палки.",
+      "Собери минимум 4 палки — они понадобятся для первых кремнёвых инструментов."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          95,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_welcome"
+  ],
+  "tasks": {
+    "sticks": {
+      "type": "theseus:item",
+      "title": "Палки (из листвы)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:stick"
+      },
+      "item": "minecraft:stick",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "15 опыта",
+      "xptype": "points",
+      "amount": 15
+    }
+  }
+}

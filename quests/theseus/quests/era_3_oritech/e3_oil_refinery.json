@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:refinery"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Нефтепереработка: Центрифуга и НПЗ",
+    "subtitle": "Пластик, дизель и биосталь",
+    "description": [
+      "Пора перерабатывать нефть! Построй Центрифугу (Centrifuge) и Нефтеперерабатывающий завод (Refinery).",
+      "Поставь модули колонны (Refinery Chamber Module) сверху на Refinery, закачай сырую нефть — получишь Пластик (Plastic Sheet), дизель, тяжёлое масло и топливо для генераторов!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          380,
+          45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_unified_steel"
+  ],
+  "tasks": {
+    "cent": {
+      "type": "theseus:item",
+      "title": "Centrifuge",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:centrifuge"
+      },
+      "item": "oritech:centrifuge",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "ref": {
+      "type": "theseus:item",
+      "title": "Refinery",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:refinery"
+      },
+      "item": "oritech:refinery",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "pl": {
+      "type": "theseus:item",
+      "title": "Plastic Sheet",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:plastic_sheet"
+      },
+      "item": "oritech:plastic_sheet",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "85 опыта",
+      "xptype": "points",
+      "amount": 85
+    }
+  }
+}

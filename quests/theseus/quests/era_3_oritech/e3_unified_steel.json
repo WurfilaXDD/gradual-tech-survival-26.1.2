@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:steel_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Единая Сталь сборки",
+    "subtitle": "Ноль дубликатов между Oritech и Mekanism!",
+    "description": [
+      "Загрузи в Литейную печь (Foundry) Железный слиток + Угольную пыль → получишь Единый Стальной слиток (oritech:steel_ingot)!",
+      "Благодаря нашему датапаку вся сталь в сборке едина — эти слитки напрямую подходят для машин Mekanism в Эпохе 4!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          380,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_pulverizer_foundry"
+  ],
+  "tasks": {
+    "steel": {
+      "type": "theseus:item",
+      "title": "Единая сталь",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:steel_ingot"
+      },
+      "item": "oritech:steel_ingot",
+      "amount": 16,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "70 опыта",
+      "xptype": "points",
+      "amount": 70
+    }
+  }
+}

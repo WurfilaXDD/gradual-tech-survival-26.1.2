@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "primity"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": "create:brass_casing",
+    "h": "powah:dielectric_rod_horizontal",
+    "i": "primity:cast_iron_ingot",
+    "v": "powah:dielectric_rod"
+  },
+  "pattern": [
+    "ihi",
+    "vbv",
+    "ihi"
+  ],
+  "result": {
+    "count": 1,
+    "id": "powah:dielectric_casing"
+  }
+}

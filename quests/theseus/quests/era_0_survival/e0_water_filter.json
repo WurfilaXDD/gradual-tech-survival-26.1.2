@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "homeostatic:leather_flask"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hearts.png",
+    "title": "Чистая вода и Жажда (Homeostatic)",
+    "subtitle": "Не пей сырую воду из реки!",
+    "description": [
+      "Сырая вода из рек и озёр может отравить — воду нужно очищать!",
+      "СПОСОБ 1 (кипячение): набери воду в бутылочку или флягу и прокипяти на КОСТРЕ или в ПЕЧИ.",
+      "СПОСОБ 2 (фильтр): скрафти Фильтр (Бумага + Древесный уголь + Бумага столбиком) и объедини с наполненной флягой в верстаке.",
+      "КРАФТ Фляги (3×3): [Нитка, Доска, Нитка] / [Кожа, пусто, Кожа] / [Кожа, Кожа, Кожа].",
+      "Совет: 1 блок земли в сетке крафта даёт подробную книгу-гайд Homeostatic."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          570,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_campfire",
+    "e0_stone_furnace"
+  ],
+  "tasks": {
+    "flask": {
+      "type": "theseus:item",
+      "title": "Кожаная фляга",
+      "icon": {
+        "type": "theseus:item",
+        "item": "homeostatic:leather_flask"
+      },
+      "item": "homeostatic:leather_flask",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "water": {
+      "type": "theseus:item",
+      "title": "Очищенная вода",
+      "icon": {
+        "type": "theseus:item",
+        "item": "homeostatic:purified_water_bottle"
+      },
+      "item": "homeostatic:purified_water_bottle",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "30 опыта",
+      "xptype": "points",
+      "amount": 30
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:machine_core_2"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Ядра машин Oritech (Core 2 → 3)",
+    "subtitle": "Как строятся анимированные мультиблоки",
+    "description": [
+      "Все крупные станки Oritech — это МУЛЬТИБЛОКИ!",
+      "КАК СОБИРАТЬ: поставь главный блок станка — вокруг появятся полупрозрачные подсказки. Заполни их блоками Machine Core (Core 2, а затем Core 3 — чем выше тир ядра, тем быстрее работает станок!).",
+      "РЕЦЕПТ НАШЕГО ДАТАПАКА: Machine Core 2 собирается вокруг Латунного корпуса Create (с медью или чугуном)."
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          190,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_motor"
+  ],
+  "tasks": {
+    "c2": {
+      "type": "theseus:item",
+      "title": "Machine Core 2",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:machine_core_2"
+      },
+      "item": "oritech:machine_core_2",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "c3": {
+      "type": "theseus:item",
+      "title": "Machine Core 3",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:machine_core_3"
+      },
+      "item": "oritech:machine_core_3",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "65 опыта",
+      "xptype": "points",
+      "amount": 65
+    }
+  }
+}

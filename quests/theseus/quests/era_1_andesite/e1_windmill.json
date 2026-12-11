@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:windmill_bearing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Ветряная мельница (мультиблок)",
+    "subtitle": "Много мощности SU без возни с водой",
+    "description": [
+      "Нужна серьёзная мощность для всей мастерской? Построй Ветряк!",
+      "КАК ПОСТРОИТЬ: поставь Windmill Bearing, приклей к нему конструкцию из Парусов (Windmill Sail) или блоков шерсти (от 8 до 128 блоков) и кликни по подшипнику пустой рукой ПКМ — ветряк начнёт вращаться!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          285,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_water_power"
+  ],
+  "tasks": {
+    "wb": {
+      "type": "theseus:item",
+      "title": "Подшипник ветряка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:windmill_bearing"
+      },
+      "item": "create:windmill_bearing",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "40 опыта",
+      "xptype": "points",
+      "amount": 40
+    }
+  }
+}

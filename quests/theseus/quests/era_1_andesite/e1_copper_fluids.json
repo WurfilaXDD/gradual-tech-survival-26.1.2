@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:copper_casing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/default.png",
+    "title": "Медная гидравлика и Трубы",
+    "subtitle": "Подготовка к паровым котлам",
+    "description": [
+      "Обтёсанное бревно + Медный слиток (ПКМ) = Медный корпус.",
+      "Сделай Жидкостные трубы (Fluid Pipe) из медных пластин и слитков, а также Механическую помпу — они понадобятся для перекачки воды в Паровой котёл и лавы в Незере."
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          570,
+          45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_fan_mill"
+  ],
+  "tasks": {
+    "cc": {
+      "type": "theseus:item",
+      "title": "Медный корпус",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:copper_casing"
+      },
+      "item": "create:copper_casing",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "pipe": {
+      "type": "theseus:item",
+      "title": "Жидкостная труба",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:fluid_pipe"
+      },
+      "item": "create:fluid_pipe",
+      "amount": 8,
+      "collection": "automatic"
+    },
+    "pump": {
+      "type": "theseus:item",
+      "title": "Механическая помпа",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:mechanical_pump"
+      },
+      "item": "create:mechanical_pump",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

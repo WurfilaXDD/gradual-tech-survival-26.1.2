@@ -1,0 +1,26 @@
+[
+  {
+    "id": "HVnmMxH1",
+    "slug": "complementary-reimagined",
+    "title": "Complementary Shaders - Reimagined",
+    "version": "r5.10.1",
+    "filename": "ComplementaryReimagined_r5.10.1.zip",
+    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+    "size": 567666,
+    "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+    "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
+    "modrinth_url": "https://modrinth.com/shader/complementary-reimagined"
+  },
+  {
+    "id": "izsIPI7a",
+    "slug": "makeup-ultra-fast-shaders",
+    "title": "MakeUp - Ultra Fast",
+    "version": "9.6b",
+    "filename": "MakeUp-UltraFast-9.6b.zip",
+    "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+    "size": 406863,
+    "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+    "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4",
+    "modrinth_url": "https://modrinth.com/shader/makeup-ultra-fast-shaders"
+  }
+]

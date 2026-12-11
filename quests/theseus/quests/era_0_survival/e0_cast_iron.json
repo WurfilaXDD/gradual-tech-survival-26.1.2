@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "primity:cast_iron_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Чугун — секрет выплавки железа",
+    "subtitle": "Механика Primity: почему печь не даёт железо сразу",
+    "description": [
+      "Добыв рудное железо каменной киркой и закинув в обычную печь, ты получишь ЧУГУН (Cast Iron Ingot)!",
+      "КАК ПОЛУЧИТЬ НАСТОЯЩЕЕ ЖЕЛЕЗО:",
+      "• Вариант А: скрафти Блок чугуна (9 чугунных слитков) и переплавь его в печи → получишь 1 целый Железный слиток.",
+      "• Вариант Б: переплавь 1 слиток чугуна в печи → получишь 1 Железный самородок (9 самородков = 1 слиток).",
+      "Золото работает похоже: 1 рудное золото в печи = 1 золотой самородок.",
+      "Собери минимум 18 чугунных слитков (хватит на первые железные слитки и крафты Primity)!"
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          665,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_stone_furnace"
+  ],
+  "tasks": {
+    "cast": {
+      "type": "theseus:item",
+      "title": "Чугунные слитки",
+      "icon": {
+        "type": "theseus:item",
+        "item": "primity:cast_iron_ingot"
+      },
+      "item": "primity:cast_iron_ingot",
+      "amount": 18,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "40 опыта",
+      "xptype": "points",
+      "amount": 40
+    }
+  }
+}

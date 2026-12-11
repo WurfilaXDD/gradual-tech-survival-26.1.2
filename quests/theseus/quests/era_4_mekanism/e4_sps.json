@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:sps_casing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "Антиматерия и SPS",
+    "subtitle": "Сверхкритический фазовый сдвигатель",
+    "description": [
+      "Перерабатывай Полоний из ядерного реактора в мультиблоке SPS (куб со скошенными углами 7×7×7 из SPS Casing и 4 SPS Port с Supercharged Coils).",
+      "На выходе — бесценные гранулы Антиматерии для Антипротонного нуклеосинтезатора!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          475,
+          -55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_fission",
+    "e4_ore_5x"
+  ],
+  "tasks": {
+    "spsc": {
+      "type": "theseus:item",
+      "title": "SPS Casing",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:sps_casing"
+      },
+      "item": "mekanism:sps_casing",
+      "amount": 32,
+      "collection": "automatic"
+    },
+    "spsp": {
+      "type": "theseus:item",
+      "title": "SPS Port",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:sps_port"
+      },
+      "item": "mekanism:sps_port",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "anti": {
+      "type": "theseus:item",
+      "title": "Antiprotonic Nucleosynthesizer",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:antiprotonic_nucleosynthesizer"
+      },
+      "item": "mekanism:antiprotonic_nucleosynthesizer",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "200 опыта",
+      "xptype": "points",
+      "amount": 200
+    }
+  }
+}

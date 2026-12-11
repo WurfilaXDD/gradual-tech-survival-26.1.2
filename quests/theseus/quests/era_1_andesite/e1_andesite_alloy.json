@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:andesite_alloy"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/default.png",
+    "title": "Андезитовый сплав",
+    "subtitle": "Кирпичик всех стартовых механизмов Create",
+    "description": [
+      "Андезитовый сплав — главный материал Эпохи 1.",
+      "ТОЧНЫЙ КРАФТ (2×2 в шахматном порядке): 2 Андезита + 2 Железных (или Цинковых, или Чугунных) самородка.",
+      "Совет: как только соберёшь Миксер, сможешь делать этот же сплав в 2 раза дешевле!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          95,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_blast_furnace"
+  ],
+  "tasks": {
+    "alloy": {
+      "type": "theseus:item",
+      "title": "Андезитовый сплав",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:andesite_alloy"
+      },
+      "item": "create:andesite_alloy",
+      "amount": 16,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "30 опыта",
+      "xptype": "points",
+      "amount": 30
+    }
+  }
+}

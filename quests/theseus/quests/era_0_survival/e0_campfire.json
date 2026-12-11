@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:campfire"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hearts.png",
+    "title": "Костёр и как его разжечь",
+    "subtitle": "Свет, тепло, лечение и защита от мобов",
+    "description": [
+      "ТОЧНЫЙ КРАФТ Костра (3×3): верх/бока — 3 палки пирамидкой, центр — 1 уголь или древесный уголь, низ — 3 любых бревна.",
+      "ВАЖНО (мод Realistic Campfires): костёр ставится ПОТУШЕННЫМ!",
+      "КАК РАЗЖЕЧЬ БЕЗ ОГНИВА: кликай по костру ПКМ ПАЛКАМИ (нужно 4 раза). Горит 5 минут, подкидывай брёвна для продления.",
+      "Бонусы: горящий костёр лечит тебя, согревает (Homeostatic), жарит еду/воду и ОТПУГИВАЕТ спавн враждебных мобов вокруг!"
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          380,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_crafting_table"
+  ],
+  "tasks": {
+    "campfire": {
+      "type": "theseus:item",
+      "title": "Костёр",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:campfire"
+      },
+      "item": "minecraft:campfire",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

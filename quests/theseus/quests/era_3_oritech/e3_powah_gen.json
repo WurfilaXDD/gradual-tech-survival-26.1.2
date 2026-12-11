@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "powah:furnator_basic"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Первая электроэнергия (FE/RF)",
+    "subtitle": "Запитываем заводы Oritech",
+    "description": [
+      "Построй первый генератор Powah! и накопитель энергии:",
+      "• Furnator (Basic) — сжигает уголь и любое печное топливо.",
+      "• Альтернатива: Thermo Generator — поставь его на блок лавы/магмы и подавай воду, получишь бесконечную пассивную энергию!",
+      "• Energy Cell — буфер энергии. Соединяй станки кабелями Powah или Energy Pipe из Oritech."
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          190,
+          45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_dielectric"
+  ],
+  "tasks": {
+    "gen": {
+      "type": "theseus:item",
+      "title": "Furnator (Basic)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "powah:furnator_basic"
+      },
+      "item": "powah:furnator_basic",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "cell": {
+      "type": "theseus:item",
+      "title": "Energy Cell (Basic)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "powah:energy_cell_basic"
+      },
+      "item": "powah:energy_cell_basic",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "60 опыта",
+      "xptype": "points",
+      "amount": 60
+    }
+  }
+}

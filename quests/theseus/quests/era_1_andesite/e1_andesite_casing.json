@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:andesite_casing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Андезитовый корпус",
+    "subtitle": "Как крафтить корпуса в Create",
+    "description": [
+      "Корпуса Create делаются прямо в мире (не в верстаке):",
+      "1) Поставь любое бревно на землю.",
+      "2) Кликни по нему ПКМ топором (получится обтёсанное бревно).",
+      "3) Кликни по обтёсанному бревну ПКМ Андезитовым сплавом → Андезитовый корпус!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          190,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_andesite_alloy"
+  ],
+  "tasks": {
+    "casing": {
+      "type": "theseus:item",
+      "title": "Андезитовый корпус",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:andesite_casing"
+      },
+      "item": "create:andesite_casing",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "30 опыта",
+      "xptype": "points",
+      "amount": 30
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "primity:flint_axe"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Кремнёвый топор (в сетке 2×2!)",
+    "subtitle": "Первый инструмент для рубки леса",
+    "description": [
+      "Верстак для топора НЕ НУЖЕН — всё собирается в сетке инвентаря 2×2!",
+      "ТОЧНЫЙ КРАФТ:",
+      "1) Выложи 3 кремня углом (2 в верхнем ряду + 1 в нижнем левом) → Навершие топора (Flint Axe Head).",
+      "2) Положи Навершие топора сверху + 1 палку снизу → Кремнёвый топор.",
+      "Мод FallingTree: дерево рубится ЦЕЛИКОМ за 1 удар (держи Shift, чтобы сломать 1 блок)."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          285,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_flint"
+  ],
+  "tasks": {
+    "axe": {
+      "type": "theseus:item",
+      "title": "Кремнёвый топор",
+      "icon": {
+        "type": "theseus:item",
+        "item": "primity:flint_axe"
+      },
+      "item": "primity:flint_axe",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

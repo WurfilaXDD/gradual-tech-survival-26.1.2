@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "comforts:hammock_white"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Гамак — пропуск дня",
+    "subtitle": "Удобно перед ночной охотой или рыбалкой",
+    "description": [
+      "Гамак позволяет проспать ДЕНЬ и проснуться к закату.",
+      "Поставь 2 блока-столба на расстоянии 3 блоков, прикрепи напротив друг друга 2 Верёвки с гвоздём (Rope and Nail) и натяни Гамак."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          95,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "s_sleeping_bag"
+  ],
+  "tasks": {
+    "hammock": {
+      "type": "theseus:item",
+      "title": "Гамак",
+      "icon": {
+        "type": "theseus:item",
+        "item": "comforts:hammock_white"
+      },
+      "item": "comforts:hammock_white",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "rope": {
+      "type": "theseus:item",
+      "title": "Верёвка с гвоздём",
+      "icon": {
+        "type": "theseus:item",
+        "item": "comforts:rope_and_nail"
+      },
+      "item": "comforts:rope_and_nail",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "20 опыта",
+      "xptype": "points",
+      "amount": 20
+    }
+  }
+}

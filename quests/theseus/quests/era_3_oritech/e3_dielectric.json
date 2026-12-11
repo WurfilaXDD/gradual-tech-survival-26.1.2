@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "powah:dielectric_casing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Диэлектрика Powah! (Склейка!)",
+    "subtitle": "Фундамент мощной RF-энергетики",
+    "description": [
+      "1) Скрафти Диэлектрическую пасту (Dielectric Paste): уголь + глина + огненный порошок (или ведро лавы).",
+      "2) Из пасты и железа сделай Диэлектрические стержни (горизонтальные и вертикальные).",
+      "3) РЕЦЕПТ НАШЕГО ДАТАПАКА: Диэлектрический корпус (Dielectric Casing) требует Латунный корпус Create в центре и Чугун Primity!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          95,
+          45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_nickel_coil"
+  ],
+  "tasks": {
+    "paste": {
+      "type": "theseus:item",
+      "title": "Диэлектрическая паста",
+      "icon": {
+        "type": "theseus:item",
+        "item": "powah:dielectric_paste"
+      },
+      "item": "powah:dielectric_paste",
+      "amount": 16,
+      "collection": "automatic"
+    },
+    "dc": {
+      "type": "theseus:item",
+      "title": "Диэлектрический корпус",
+      "icon": {
+        "type": "theseus:item",
+        "item": "powah:dielectric_casing"
+      },
+      "item": "powah:dielectric_casing",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "55 опыта",
+      "xptype": "points",
+      "amount": 55
+    }
+  }
+}

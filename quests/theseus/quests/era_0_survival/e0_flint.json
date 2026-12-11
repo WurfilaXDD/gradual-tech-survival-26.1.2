@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:flint"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Гравий и Кремень",
+    "subtitle": "Материал каменного века",
+    "description": [
+      "Ищи залежи ГРАВИЯ по берегам рек, на дне водоёмов, на склонах гор и у входов в пещеры.",
+      "Ломай гравий рукой, пока не добудешь минимум 6 кремня.",
+      "3 кремня уйдут на топор (в сетке 2×2), ещё 3 — позже на кирку (уже на верстаке)."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          190,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_sticks"
+  ],
+  "tasks": {
+    "flint": {
+      "type": "theseus:item",
+      "title": "Кремень",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:flint"
+      },
+      "item": "minecraft:flint",
+      "amount": 6,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "20 опыта",
+      "xptype": "points",
+      "amount": 20
+    }
+  }
+}

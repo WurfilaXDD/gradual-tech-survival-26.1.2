@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "emis_kiln:kiln"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Обжиговая печь (SimpleKiln)",
+    "subtitle": "Быстрый обжиг глины, стекла и камня",
+    "description": [
+      "Отличный помощник для стройки и переплавки гладкого камня (он понадобится для Доменной печи в Эпохе 1!).",
+      "ТОЧНЫЙ КРАФТ (3×3): [Кирпичи, Кирпичи, Кирпичи] / [Кирпичи, Печь, Кирпичи] / [Гладкий камень, Гладкий камень, Гладкий камень].",
+      "Обжигает стройматериалы, стекло, кирпичи и камень в 2 раза быстрее обычной печи."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          570,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_stone_furnace"
+  ],
+  "tasks": {
+    "kiln": {
+      "type": "theseus:item",
+      "title": "Обжиговая печь",
+      "icon": {
+        "type": "theseus:item",
+        "item": "emis_kiln:kiln"
+      },
+      "item": "emis_kiln:kiln",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "25 опыта",
+      "xptype": "points",
+      "amount": 25
+    }
+  }
+}

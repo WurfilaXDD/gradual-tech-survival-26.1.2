@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:machine_speed_addon"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Ускорение станков: Extender и Аддоны",
+    "subtitle": "Разгон мультиблоков Oritech",
+    "description": [
+      "У каждого мультиблока Oritech есть зелёные слоты подключения аддонов!",
+      "Поставь Machine Extender на такой слот, а вокруг него — Speed Addon (ускорение) и Efficiency Addon (экономия энергии). Завод начнёт работать молниеносно!"
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          475,
+          -135
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_assembler"
+  ],
+  "tasks": {
+    "ext": {
+      "type": "theseus:item",
+      "title": "Machine Extender",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:machine_extender"
+      },
+      "item": "oritech:machine_extender",
+      "amount": 2,
+      "collection": "automatic"
+    },
+    "spd": {
+      "type": "theseus:item",
+      "title": "Speed Addon",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:machine_speed_addon"
+      },
+      "item": "oritech:machine_speed_addon",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "eff": {
+      "type": "theseus:item",
+      "title": "Efficiency Addon",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:machine_efficiency_addon"
+      },
+      "item": "oritech:machine_efficiency_addon",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "60 опыта",
+      "xptype": "points",
+      "amount": 60
+    }
+  }
+}

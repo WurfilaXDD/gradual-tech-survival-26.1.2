@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "travelersbackpack:travelers_backpack"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Рюкзак путешественника",
+    "subtitle": "Переносной склад + баки для воды и лавы",
+    "description": [
+      "Traveler's Backpack носится на спине (кнопка B), хранит кучу лута, 2 резервуара под жидкости и встроенный спальник.",
+      "КРАФТ: 4 кожи по углам, 2 бака (стекло + железо) по бокам, сундук в центре, спальник снизу, золотой слиток сверху (точный шаблон в JEI)."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          0,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [],
+  "tasks": {
+    "bp": {
+      "type": "theseus:item",
+      "title": "Рюкзак путешественника",
+      "icon": {
+        "type": "theseus:item",
+        "item": "travelersbackpack:travelers_backpack"
+      },
+      "item": "travelersbackpack:travelers_backpack",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

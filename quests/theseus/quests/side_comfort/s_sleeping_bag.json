@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "comforts:sleeping_bag_white"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hearts.png",
+    "title": "Походный спальник",
+    "subtitle": "Сон в пути без сброса точки спавна",
+    "description": [
+      "Спальник из мода Comforts позволяет переждать ночь в далёком походе, НЕ переписывая кровать на твоей базе!",
+      "ТОЧНЫЙ КРАФТ: 3 шерсти одного цвета в горизонтальный ряд (на верстаке 3×3)."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [],
+  "tasks": {
+    "bag": {
+      "type": "theseus:item",
+      "title": "Спальный мешок",
+      "icon": {
+        "type": "theseus:item",
+        "item": "comforts:sleeping_bag_white"
+      },
+      "item": "comforts:sleeping_bag_white",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "20 опыта",
+      "xptype": "points",
+      "amount": 20
+    }
+  }
+}

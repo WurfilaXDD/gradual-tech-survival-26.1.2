@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanismgenerators:fusion_reactor_controller"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "Термоядерный реактор (Fusion)",
+    "subtitle": "Чистая и практически бесконечная энергия",
+    "description": [
+      "Вершина энергетики сборки! Построй тороид 5×5×5 из Fusion Reactor Frame, Laser Focus Matrix, Fusion Reactor Port и Controller сверху.",
+      "Заряди Hohlraum D-T топливом, выстрели в матрицу лазером (от 400 MFE) и подавай Дейтерий + Тритий — реактор обеспечит энергией целую планету!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          570,
+          55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_turbine"
+  ],
+  "tasks": {
+    "ctrl": {
+      "type": "theseus:item",
+      "title": "Fusion Reactor Controller",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:fusion_reactor_controller"
+      },
+      "item": "mekanismgenerators:fusion_reactor_controller",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "fr": {
+      "type": "theseus:item",
+      "title": "Fusion Reactor Frame",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:fusion_reactor_frame"
+      },
+      "item": "mekanismgenerators:fusion_reactor_frame",
+      "amount": 32,
+      "collection": "automatic"
+    },
+    "hohl": {
+      "type": "theseus:item",
+      "title": "Hohlraum",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:hohlraum"
+      },
+      "item": "mekanismgenerators:hohlraum",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "250 опыта",
+      "xptype": "points",
+      "amount": 250
+    }
+  }
+}

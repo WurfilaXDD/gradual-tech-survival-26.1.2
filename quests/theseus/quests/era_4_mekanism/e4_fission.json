@@ -1,0 +1,73 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanismgenerators:fission_reactor_casing"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Ядерный реактор деления (Fission)",
+    "subtitle": "ОСТОРОЖНО: радиация и обязательное охлаждение!",
+    "description": [
+      "Построй герметичный мультиблок от 3×4×3 (стенки из Fission Reactor Casing и Reactor Glass, внутри колонны Fission Fuel Assembly со стержнями Control Rod Assembly сверху).",
+      "ПРАВИЛА БЕЗОПАСНОСТИ (особенно в хардкоре!):",
+      "• ВСЕГДА подавай огромный поток ВОДЫ (или натрия) до запуска!",
+      "• Поставь аварийный датчик (Logic Adapter), отключающий реактор при перегреве.",
+      "• Ядерные отходы перерабатывай в Солнечном нейтронном активаторе → Полоний и Плутоний!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          380,
+          55
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_qio",
+    "e4_ore_3x"
+  ],
+  "tasks": {
+    "fc": {
+      "type": "theseus:item",
+      "title": "Fission Reactor Casing",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:fission_reactor_casing"
+      },
+      "item": "mekanismgenerators:fission_reactor_casing",
+      "amount": 32,
+      "collection": "automatic"
+    },
+    "fa": {
+      "type": "theseus:item",
+      "title": "Fission Fuel Assembly",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:fission_fuel_assembly"
+      },
+      "item": "mekanismgenerators:fission_fuel_assembly",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "cr": {
+      "type": "theseus:item",
+      "title": "Control Rod Assembly",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:control_rod_assembly"
+      },
+      "item": "mekanismgenerators:control_rod_assembly",
+      "amount": 4,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "150 опыта",
+      "xptype": "points",
+      "amount": 150
+    }
+  }
+}

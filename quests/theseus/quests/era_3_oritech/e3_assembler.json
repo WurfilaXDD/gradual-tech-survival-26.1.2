@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:assembler"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Сборочный комплекс (Assembler)",
+    "subtitle": "Массовая электроника и дешёвые Моторы ×2",
+    "description": [
+      "Построй мультиблок Assembler (требует Machine Core).",
+      "Зачем он критически важен:",
+      "• Делает по 2 Мотора Oritech за 1 Точный механизм Create!",
+      "• Производит Carbon Fibre, Superconductors, Processing Unit и модули ускорения."
+    ],
+    "groups": {
+      "Эпоха 3: Заводы Oritech и Powah!": {
+        "position": [
+          475,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e3_unified_steel"
+  ],
+  "tasks": {
+    "asm": {
+      "type": "theseus:item",
+      "title": "Assembler",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:assembler"
+      },
+      "item": "oritech:assembler",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "80 опыта",
+      "xptype": "points",
+      "amount": 80
+    }
+  }
+}

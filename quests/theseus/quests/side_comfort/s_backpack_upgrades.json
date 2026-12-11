@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "travelersbackpack:iron_tier_upgrade"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Апгрейды рюкзака",
+    "subtitle": "Больше слотов и карманный верстак",
+    "description": [
+      "Рюкзак можно прокачивать в столе кузнеца (Smithing Table) или слотах апгрейдов!",
+      "Сделай Железное улучшение объёма и Модуль верстака — сможешь крафтить 3×3 прямо в инвентаре рюкзака.",
+      "Дальше доступны золотой/алмазный/незеритовый тиры, магнит, автокормление и печь в рюкзаке."
+    ],
+    "groups": {
+      "Быт, Кухня, Склад и Путешествия": {
+        "position": [
+          95,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "s_backpack"
+  ],
+  "tasks": {
+    "tier": {
+      "type": "theseus:item",
+      "title": "Железный тир рюкзака",
+      "icon": {
+        "type": "theseus:item",
+        "item": "travelersbackpack:iron_tier_upgrade"
+      },
+      "item": "travelersbackpack:iron_tier_upgrade",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "craft": {
+      "type": "theseus:item",
+      "title": "Апгрейд верстака",
+      "icon": {
+        "type": "theseus:item",
+        "item": "travelersbackpack:crafting_upgrade"
+      },
+      "item": "travelersbackpack:crafting_upgrade",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "35 опыта",
+      "xptype": "points",
+      "amount": 35
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:furnace"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/default.png",
+    "title": "Каменная кирка и Печь",
+    "subtitle": "Добыча железной руды и первая плавка",
+    "description": [
+      "Кремнёвая кирка добывает камень, но для ЖЕЛЕЗНОЙ РУДЫ нужна каменная кирка!",
+      "ТОЧНЫЙ КРАФТ Каменной кирки: 3 булыжника сверху + 2 палки столбиком вниз.",
+      "ТОЧНЫЙ КРАФТ Печи: 8 булыжников по периметру верстака 3×3.",
+      "Совет: если ещё не нашёл уголь, переплавь брёвна в печи — получишь Древесный уголь (подойдёт для факелов, костра и фильтров воды)."
+    ],
+    "groups": {
+      "Эпоха 0: Первые шаги и Кремень": {
+        "position": [
+          570,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e0_flint_pickaxe"
+  ],
+  "tasks": {
+    "stone_pick": {
+      "type": "theseus:item",
+      "title": "Каменная кирка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:stone_pickaxe"
+      },
+      "item": "minecraft:stone_pickaxe",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "furnace": {
+      "type": "theseus:item",
+      "title": "Печь",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:furnace"
+      },
+      "item": "minecraft:furnace",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "30 опыта",
+      "xptype": "points",
+      "amount": 30
+    }
+  }
+}

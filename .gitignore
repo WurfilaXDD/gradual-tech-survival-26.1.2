@@ -1,0 +1,16 @@
+# Скомпилированные архивы и сторонние бинарники (не храним в git из-за размера и лицензий)
+dist/
+*.mrpack
+*.jar
+*.zip
+
+# Локальная папка для ручных портов CurseForge при локальной сборке .mrpack
+vendor/
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "mekanism:digital_miner"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Цифровой шахтёр (Digital Miner)",
+    "subtitle": "Телепортация нужных руд прямо из недр",
+    "description": [
+      "Установи Digital Miner, подведи энергию, задай фильтр по тегу (например, `c:ores/uranium` или `c:ores/fluorite`) и включи — он аккуратно выкопает все нужные руды в радиусе до 32 блоков, даже не разрушая ландшафт (если включить замену камнем)!"
+    ],
+    "groups": {
+      "Эпоха 4: Mekanism, Реакторы и Финал": {
+        "position": [
+          285,
+          145
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e4_qio"
+  ],
+  "tasks": {
+    "dm": {
+      "type": "theseus:item",
+      "title": "Digital Miner",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanism:digital_miner"
+      },
+      "item": "mekanism:digital_miner",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "110 опыта",
+      "xptype": "points",
+      "amount": 110
+    }
+  }
+}

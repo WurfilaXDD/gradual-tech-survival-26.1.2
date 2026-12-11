@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:goggles"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "Набор инженера: Ключ и Очки",
+    "subtitle": "Незаменимые инструменты Create",
+    "description": [
+      "• Гаечный ключ (Wrench): поворачивает механизмы ПКМ и мгновенно снимает их в инвентарь по Shift+ПКМ.",
+      "• Очки инженера (Goggles): показывают скорость вращения (RPM), генерацию и нагрузку (SU) при взгляде на любой механизм.",
+      "Нажми и удерживай W на любом блоке Create в инвентаре, чтобы открыть встроенную 3D-анимацию (Ponder)!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          95,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_andesite_alloy"
+  ],
+  "tasks": {
+    "wrench": {
+      "type": "theseus:item",
+      "title": "Гаечный ключ",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:wrench"
+      },
+      "item": "create:wrench",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "goggles": {
+      "type": "theseus:item",
+      "title": "Очки инженера",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:goggles"
+      },
+      "item": "create:goggles",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "30 опыта",
+      "xptype": "points",
+      "amount": 30
+    }
+  }
+}

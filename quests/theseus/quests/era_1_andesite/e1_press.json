@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:mechanical_press"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Механический пресс и Пластины",
+    "subtitle": "Штамповка железных, медных и золотых листов",
+    "description": [
+      "Механический пресс штампует металлические пластины (Sheets) — без них не сделать продвинутые машины.",
+      "УСТАНОВКА: поставь Депо (Depot) или конвейер, а ровно на 1 блок выше — Механический пресс. Подведи вращение к прессу и положи слиток на Депо.",
+      "В Primity для крафта пресса подходит и блок чугуна, и блок железа!"
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          380,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_water_power"
+  ],
+  "tasks": {
+    "press": {
+      "type": "theseus:item",
+      "title": "Механический пресс",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:mechanical_press"
+      },
+      "item": "create:mechanical_press",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "depot": {
+      "type": "theseus:item",
+      "title": "Депо",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:depot"
+      },
+      "item": "create:depot",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "40 опыта",
+      "xptype": "points",
+      "amount": 40
+    }
+  }
+}

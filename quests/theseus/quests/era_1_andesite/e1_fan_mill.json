@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "create:encased_fan"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/gears.png",
+    "title": "Вентилятор и Жернова (промывка руд!)",
+    "subtitle": "Бесплатная плавка лавой и мытьё гравия",
+    "description": [
+      "Закрытый вентилятор (Encased Fan) — одна из самых крутых механик Create:",
+      "• Поставь ВОДУ перед потоком воздуха → Промывка! Гравий превращается в кремень и самородки железа, песок душ — в кварц и золото.",
+      "• Поставь ЛАВУ перед потоком → Бесплатная массовая плавка целых стаков руд без угля!",
+      "• Поставь КОСТЁР → Массовая жарка еды!",
+      "А Жернова (Millstone) перемалывают пшеницу в муку и булыжник в гравий."
+    ],
+    "groups": {
+      "Эпоха 1: Сплавы, Алмазы и Create": {
+        "position": [
+          475,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e1_press",
+    "e1_mixer"
+  ],
+  "tasks": {
+    "fan": {
+      "type": "theseus:item",
+      "title": "Закрытый вентилятор",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:encased_fan"
+      },
+      "item": "create:encased_fan",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "mill": {
+      "type": "theseus:item",
+      "title": "Жернова",
+      "icon": {
+        "type": "theseus:item",
+        "item": "create:millstone"
+      },
+      "item": "create:millstone",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "40 опыта",
+      "xptype": "points",
+      "amount": 40
+    }
+  }
+}
