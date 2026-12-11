@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderitemod"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "mekanism:alloy_atomic",
+    "E": "enderitemod:enderite_ingot",
+    "F": "oritech:fluxite"
+  },
+  "pattern": [
+    "AFA",
+    "FEF",
+    "AFA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "undergarden:catalyst"
+  }
+}

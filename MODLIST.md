@@ -1,6 +1,6 @@
-# Состав сборки Gradual Tech Survival `v1.2.5`
+# Состав сборки Gradual Tech Survival `v1.3.0`
 
-Всего установлено **95 модов** (92 с Modrinth + 3 порта с CurseForge) и **2 шейдерпака** под **Minecraft 26.1.2 (NeoForge 26.1.2.130)**.
+Всего установлено **97 модов** (94 с Modrinth + 3 порта с CurseForge) и **2 шейдерпака** под **Minecraft 26.1.2 (NeoForge 26.1.2.130)**.
 
 ## 🧩 Порты с CurseForge и внешние ассеты (3 мода + ассеты)
 
@@ -38,6 +38,14 @@
 | [Primity](https://modrinth.com/mod/primity) | `0.2.2+26.1-neoforge` | `primity-0.2.2+26.1-neoforge.jar` |
 | [Theseus Quests](https://modrinth.com/mod/theseus-quests) | `26.1-1.1.0` | `theseus-neoforge-26.1.2-1.1.0.jar` |
 
+## 🌌 Пост-драконий эндгейм и измерения (3)
+
+| Мод | Версия | Файл |
+|---|---|---|
+| [Enderite Mod](https://modrinth.com/mod/enderite-mod) | `1.8.3` | `enderitemod-neoforge-26.1.2-1.8.3.jar` |
+| [Stellarity](https://modrinth.com/mod/stellarity) | `6.0.1` | `Stellarity-6.0.1.jar` |
+| [The Undergarden](https://modrinth.com/mod/the-undergarden) | `0.9.8` | `The_Undergarden-26.1.2-0.9.8.jar` |
+
 ## 🏕️ Выживание, сезоны, быт и кооп (13)
 
 | Мод | Версия | Файл |
@@ -56,7 +64,7 @@
 | [Realistic Campfires](https://modrinth.com/mod/realistic-campfires) | `3.1.1+26.1-neoforge` | `3.1.1+26.1-neoforge.jar` |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | `26.1.2-11.2.12` | `travelersbackpack-neoforge-26.1.2-11.2.12.jar` |
 
-## 🌍 Генерация мира и структуры (без новых мобов) (15)
+## 🌍 Генерация мира и структуры (без новых мобов) (14)
 
 | Мод | Версия | Файл |
 |---|---|---|
@@ -68,7 +76,6 @@
 | [MES - Moog's End Structures](https://modrinth.com/mod/mes-moogs-end-structures) | `2.2.1` | `MoogsEndStructures-universal-1.21-2.2.1.jar` |
 | [MVS - Moog's Voyager Structures](https://modrinth.com/mod/moogs-voyager-structures) | `5.2.1` | `MoogsVoyagerStructures-universal-1.21-5.2.1.jar` |
 | [Nature's Compass](https://modrinth.com/mod/natures-compass) | `26.1-3.3.0-neoforge` | `NaturesCompass-26.1-3.3.0-neoforge.jar` |
-| [Nullscape](https://modrinth.com/mod/nullscape) | `1.2.20` | `Nullscape_26.1.2_v1.2.20.jar` |
 | [Structory](https://modrinth.com/mod/structory) | `1.3.17` | `Structory_26.2_v1.3.7.jar` |
 | [Structory: Towers](https://modrinth.com/mod/structory-towers) | `1.0.17` | `Structory_Towers_26.2_v1.0.17.jar` |
 | [Tectonic](https://modrinth.com/mod/tectonic) | `3.0.28-neoforge-26.1` | `tectonic-3.0.28-neoforge-26.1.jar` |

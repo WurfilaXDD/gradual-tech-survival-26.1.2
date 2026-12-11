@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "enderitemod:enderite_chestplate"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Эндеритовое снаряжение и Шалкер",
+    "subtitle": "Броня и инструменты, которые НЕ тонут в Пустоте!",
+    "description": [
+      "Улучши незеритовую экипировку слитками Эндерита на столе кузнеца (или скрафти Эндеритовый шалкер и Элитры).",
+      "Главная фишка Эндерита: если предмет упадёт в Пустоту Энда, он НЕ исчезнет, а зависнет в воздухе — идеально для хардкорного выживания!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          190,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_enderite_ore",
+    "e5_end_biomes"
+  ],
+  "tasks": {
+    "epick": {
+      "type": "theseus:item",
+      "title": "Эндеритовая кирка",
+      "icon": {
+        "type": "theseus:item",
+        "item": "enderitemod:enderite_pickaxe"
+      },
+      "item": "enderitemod:enderite_pickaxe",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "echest": {
+      "type": "theseus:item",
+      "title": "Эндеритовый нагрудник",
+      "icon": {
+        "type": "theseus:item",
+        "item": "enderitemod:enderite_chestplate"
+      },
+      "item": "enderitemod:enderite_chestplate",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "eshulk": {
+      "type": "theseus:item",
+      "title": "Эндеритовый шалкер",
+      "icon": {
+        "type": "theseus:item",
+        "item": "enderitemod:enderite_shulker_box"
+      },
+      "item": "enderitemod:enderite_shulker_box",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "200 опыта",
+      "xptype": "points",
+      "amount": 200
+    }
+  }
+}

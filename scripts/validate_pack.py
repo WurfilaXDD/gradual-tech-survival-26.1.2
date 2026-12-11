@@ -55,6 +55,7 @@ def validate_datapack():
     era2 = load_json(stages_dir / "era_2.json")
     era3 = load_json(stages_dir / "era_3.json")
     era4 = load_json(stages_dir / "era_4.json")
+    era5 = load_json(stages_dir / "era_5.json")
 
     # Chapters 2.6 LockRules.isLocked uses OR semantics across defining stages!
     overlap = set(era1.get("items", [])) & set(era2.get("items", []))
@@ -62,13 +63,16 @@ def validate_datapack():
         raise RuntimeError(
             f"CRITICAL: era_1 and era_2 share {len(overlap)} items (would unlock early due to Chapters OR semantics!): {sorted(overlap)[:10]}"
         )
+    ns_sets = [set(era3.get("namespaces", [])), set(era4.get("namespaces", [])), set(era5.get("namespaces", []))]
+    if len(ns_sets[0] | ns_sets[1] | ns_sets[2]) != sum(len(s) for s in ns_sets):
+        raise RuntimeError("CRITICAL: overlapping namespaces across era_3 / era_4 / era_5!")
     if "create:train_casing" in era2.get("items", []):
         raise RuntimeError("era_2.json contains invalid ID 'create:train_casing' (should be 'create:railway_casing')")
 
     print(
         f"[OK] Datapack: {len(json_files)} valid JSON files | "
         f"era_1={len(era1.get('items', []))} items, era_2={len(era2.get('items', []))} items (0 overlap), "
-        f"era_3={era3.get('namespaces', [])}, era_4={era4.get('namespaces', [])}"
+        f"era_3={era3.get('namespaces', [])}, era_4={era4.get('namespaces', [])}, era_5={era5.get('namespaces', [])}"
     )
 
 

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:chorus_fruit"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "23 биома Энда и Испытания Городов",
+    "subtitle": "Stellarity превращает внешние острова в полноценный мир",
+    "description": [
+      "Отправляйся за внешние врата Энда! В Stellarity тебя ждут 23 новых биома (Crystal Crags, The Hallow, Ender Wastes, Frozen End и др.), деревни Энда и переделанные Города Энда.",
+      "ВАЖНО ПРО ГОРОДА ЭНДА: теперь они работают как Trial Chambers — внутри усиленные спавнеры испытаний, хранилища с ключами и защитные кристаллы, запрещающие ломать блоки, пока кристалл цел!",
+      "СОВЕТ: в биоме The Hallow вода умеет трансмутировать брошенные в неё предметы!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          95,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_altar"
+  ],
+  "tasks": {
+    "chorus": {
+      "type": "theseus:item",
+      "title": "Плод хоруса (разведка островов)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:chorus_fruit"
+      },
+      "item": "minecraft:chorus_fruit",
+      "amount": 16,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "140 опыта",
+      "xptype": "points",
+      "amount": 140
+    }
+  }
+}

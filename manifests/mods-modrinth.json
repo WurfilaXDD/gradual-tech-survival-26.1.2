@@ -351,6 +351,19 @@
     "modrinth_url": "https://modrinth.com/mod/endrem"
   },
   {
+    "id": "6lvRWqbA",
+    "slug": "enderite-mod",
+    "title": "Enderite Mod",
+    "version": "1.8.3",
+    "filename": "enderitemod-neoforge-26.1.2-1.8.3.jar",
+    "url": "https://cdn.modrinth.com/data/6lvRWqbA/versions/77dMkc9l/enderitemod-neoforge-26.1.2-1.8.3.jar",
+    "size": 1870362,
+    "sha1": "9bf084b5f1927169335a7a5779dfcbe07ece085c",
+    "sha512": "f1eb633eb3c577416699f3306662d5cd9e1adb1618dcde8dd99f70416cc0ca3a04b25513df4fb70848d8ea59af167f8b67fa31b025a7fffad64cd1287fd7cb15",
+    "is_root": true,
+    "modrinth_url": "https://modrinth.com/mod/enderite-mod"
+  },
+  {
     "id": "ugCWUHV9",
     "slug": "enhanced-celestials-2-core",
     "title": "Enhanced Celestials 2: Core",
@@ -793,19 +806,6 @@
     "modrinth_url": "https://modrinth.com/mod/not-enough-animations"
   },
   {
-    "id": "LPjGiSO4",
-    "slug": "nullscape",
-    "title": "Nullscape",
-    "version": "1.2.20",
-    "filename": "Nullscape_26.1.2_v1.2.20.jar",
-    "url": "https://cdn.modrinth.com/data/LPjGiSO4/versions/qHr8VcwZ/Nullscape_26.1.2_v1.2.20.jar",
-    "size": 346778,
-    "sha1": "a03b0ca25523b1fd9366b26d27c4e82298dca62c",
-    "sha512": "f6c3a74d21a016adf5d21dd2fc503afac5bfe18241153d791cf2a7bfc1c6982fabe526daf1a08f2f10b4cfa6886b1006e0aaf54fcaf4c7fd201def7c0a43df77",
-    "is_root": true,
-    "modrinth_url": "https://modrinth.com/mod/nullscape"
-  },
-  {
     "id": "4sYI62kA",
     "slug": "oritech",
     "title": "Oritech",
@@ -1014,6 +1014,19 @@
     "modrinth_url": "https://modrinth.com/mod/spark"
   },
   {
+    "id": "bZgeDzN8",
+    "slug": "stellarity",
+    "title": "Stellarity",
+    "version": "6.0.1",
+    "filename": "Stellarity-6.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/bZgeDzN8/versions/WBiwFsvZ/Stellarity-6.0.1.jar",
+    "size": 12380235,
+    "sha1": "ae50ee6fb8953bddca00c715f41fd21920291768",
+    "sha512": "77cc4ce50313f9051ddbfad5a9062b98edb4d596dba222c9c4df4a88ebcb68b08b5fa709432c6df44359e381568c7cb1c7cc8208983c772fb6182aa9443e33d1",
+    "is_root": true,
+    "modrinth_url": "https://modrinth.com/mod/stellarity"
+  },
+  {
     "id": "aKCwCJlY",
     "slug": "structory",
     "title": "Structory",
@@ -1064,6 +1077,19 @@
     "sha512": "160f310b1c45fea4799ceeb1245d30f62e48852e620a46e1f1e08891bc9537019cae28d68161d3c92920505cec155a7e102b31d8555b769755d559217ecb6fa2",
     "is_root": true,
     "modrinth_url": "https://modrinth.com/mod/terralith"
+  },
+  {
+    "id": "Ejfl5qDL",
+    "slug": "the-undergarden",
+    "title": "The Undergarden",
+    "version": "0.9.8",
+    "filename": "The_Undergarden-26.1.2-0.9.8.jar",
+    "url": "https://cdn.modrinth.com/data/Ejfl5qDL/versions/e8zLw9Sq/The_Undergarden-26.1.2-0.9.8.jar",
+    "size": 45630944,
+    "sha1": "a25abfa93b17365bd211c4b3693ba4098706dbf0",
+    "sha512": "ad0e5fc94d5fda547ba0ed99abc9367ad9e3d910d4dd60a40b2945cbb753710e32a8c3b5a6e5f78897ce7d129bc95cfb68b9f3e57b6a27f346ad165f1951e21c",
+    "is_root": true,
+    "modrinth_url": "https://modrinth.com/mod/the-undergarden"
   },
   {
     "id": "fx73ivjN",

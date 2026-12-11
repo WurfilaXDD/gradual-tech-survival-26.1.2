@@ -1,0 +1,12 @@
+{
+  "namespaces": [
+    "enderitemod",
+    "undergarden"
+  ],
+  "fluid_namespaces": [
+    "undergarden"
+  ],
+  "dimensions": [
+    "undergarden:undergarden"
+  ]
+}

@@ -4,13 +4,17 @@
       "type": "theseus:item",
       "item": "minecraft:dragon_head"
     },
-    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
-    "title": "ФИНАЛ: Врата в Истинный Энд",
-    "subtitle": "Покори Nullscape и победи Дракона Края!",
+    "icon_background": "theseus:textures/gui/quest_backgrounds/octagons.png",
+    "title": "ВРАТА ЭПОХИ 5: Покорение Дракона Края",
+    "subtitle": "Убийство Дракона — это НЕ конец! Открывает хардлок Эпохи 5",
     "description": [
-      "Вставь все 12 уникальных Глаз End Remastered в рамку портала крепости и шагни в переработанный Энд (мод Nullscape)!",
-      "Победи Дракона Края вместе с другом и исследуй кристальные острова Энда.",
-      "Поздравляем! Вы прошли всю технологическую лестницу Gradual Tech Survival — от кремня и костра до термоядерного синтеза и Энда!"
+      "Вставь все 12 уникальных Глаз End Remastered в рамку портала крепости и шагни в переделанный Энд (мод Stellarity)!",
+      "ВНИМАНИЕ: бой с Драконом Края в Stellarity полностью переработан — Дракон неуязвим, пока цел хоть один кристалл, и использует новые атаки!",
+      "Возьми пустые стеклянные бутылочки, собери 4 Дыхания Дракона в бою и победи Дракона.",
+      "ЧТО АВТОМАТИЧЕСКИ ОТКРОЕТСЯ (Chapters — Эпоха 5):",
+      "• Пробудится Алтарь Проклятых (Stellarity) на главном острове Энда.",
+      "• Разблокируется весь Enderite Mod (руда Эндерит и броня выше Незерита).",
+      "• Разблокируется всё измерение The Undergarden (15 биомов, 4 руды и босс Забытый Страж)!"
     ],
     "groups": {
       "Эпоха 4: Mekanism, Реакторы и Финал": {
@@ -30,14 +34,34 @@
       "title": "Войти в измерение Энд",
       "from": "minecraft:overworld",
       "to": "minecraft:the_end"
+    },
+    "breath": {
+      "type": "theseus:item",
+      "title": "Дыхание Дракона (собери в бою)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:dragon_breath"
+      },
+      "item": "minecraft:dragon_breath",
+      "amount": 4,
+      "collection": "automatic"
     }
   },
   "rewards": {
     "xp": {
       "type": "theseus:xp",
-      "title": "500 опыта",
+      "title": "350 опыта",
       "xptype": "points",
-      "amount": 500
+      "amount": 350
+    },
+    "unlock_stage": {
+      "type": "theseus:command",
+      "title": "Открыть Эпоху 5 (Enderite и The Undergarden)",
+      "command": "chapters add @a gradual_tech:era_5"
     }
+  },
+  "settings": {
+    "auto_claim_rewards": true,
+    "unlock_notification": true
   }
 }

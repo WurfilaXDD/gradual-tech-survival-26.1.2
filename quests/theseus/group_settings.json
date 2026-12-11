@@ -34,5 +34,11 @@
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100
+  },
+  "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+    "icon": "enderitemod:enderite_ingot",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
   }
 }

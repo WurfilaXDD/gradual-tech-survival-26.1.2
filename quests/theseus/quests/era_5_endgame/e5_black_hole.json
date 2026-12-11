@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:black_hole"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "Чёрная дыра и Super AI Chip",
+    "subtitle": "Абсолютная вершина технологий Oritech",
+    "description": [
+      "Столкни сверхтяжёлые частицы в Ускорителе Oritech, чтобы создать искусственную Чёрную дыру (Black Hole) и процессор Super AI Chip!",
+      "СОВЕТ: не ставь Чёрную дыру рядом с любимыми постройками — сначала изучи её радиус притяжения!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          190,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_end_platinum"
+  ],
+  "tasks": {
+    "bh": {
+      "type": "theseus:item",
+      "title": "Black Hole (Oritech)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:black_hole"
+      },
+      "item": "oritech:black_hole",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "ai": {
+      "type": "theseus:item",
+      "title": "Super AI Chip",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:super_ai_chip"
+      },
+      "item": "oritech:super_ai_chip",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "250 опыта",
+      "xptype": "points",
+      "amount": 250
+    }
+  }
+}

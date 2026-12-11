@@ -1,0 +1,61 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "enderitemod:enderite_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Добыча и плавка Эндерита",
+    "subtitle": "Металл следующего тира после Незерита",
+    "description": [
+      "Хардлок Эпохи 5 снят — теперь можно добывать и использовать Эндерит (Enderite Mod)!",
+      "КАК ДОБЫТЬ ЭНДЕРИТ (важная механика!):",
+      "1) Руда Эндерита встречается на внешних островах Энда (чаще на нижних уровнях, Y = 12..48).",
+      "2) Обычную руду Эндерита НЕЛЬЗЯ сразу сломать киркой — её нужно сначала ВЗОРВАТЬ (TNT или кроватью/кристаллом), чтобы она треснула (Cracked Enderite Ore)!",
+      "3) Собери треснувшую руду, переплавь в Доменной печи → Enderite Scrap, и соедини 4 лома + 4 алмаза (или в кузнице — смотри JEI) в Слиток Эндерита!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          95,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_altar"
+  ],
+  "tasks": {
+    "scrap": {
+      "type": "theseus:item",
+      "title": "Лом эндерита",
+      "icon": {
+        "type": "theseus:item",
+        "item": "enderitemod:enderite_scrap"
+      },
+      "item": "enderitemod:enderite_scrap",
+      "amount": 4,
+      "collection": "automatic"
+    },
+    "ingot": {
+      "type": "theseus:item",
+      "title": "Слиток эндерита",
+      "icon": {
+        "type": "theseus:item",
+        "item": "enderitemod:enderite_ingot"
+      },
+      "item": "enderitemod:enderite_ingot",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "180 опыта",
+      "xptype": "points",
+      "amount": 180
+    }
+  }
+}

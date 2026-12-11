@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "oritech:particle_accelerator"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "Платина Энда и Ускоритель частиц",
+    "subtitle": "Индустриальный пост-драконий рывок Oritech",
+    "description": [
+      "На островах Энда генерируется редкая Платиновая руда Oritech (Endstone Platinum Ore)!",
+      "Добудь платину и построй главный мега-мультиблок Oritech — Кольцевой Ускоритель частиц (Particle Accelerator) из Accelerator Ring, Accelerator Motor и Accelerator Sensor.",
+      "Разгоняя предметы до околосветовых скоростей, ты получишь материалы для Чёрной дыры и Super AI Chip!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          95,
+          95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_altar"
+  ],
+  "tasks": {
+    "plat": {
+      "type": "theseus:item",
+      "title": "Слиток платины Oritech",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:platinum_ingot"
+      },
+      "item": "oritech:platinum_ingot",
+      "amount": 16,
+      "collection": "automatic"
+    },
+    "acc": {
+      "type": "theseus:item",
+      "title": "Particle Accelerator",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:particle_accelerator"
+      },
+      "item": "oritech:particle_accelerator",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "200 опыта",
+      "xptype": "points",
+      "amount": 200
+    }
+  }
+}

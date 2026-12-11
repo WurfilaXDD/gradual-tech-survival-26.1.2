@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "undergarden:catalyst"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/octagons.png",
+    "title": "Катализатор Портала (Склейка Эпохи 5!)",
+    "subtitle": "Ключ в новое измерение The Undergarden",
+    "description": [
+      "РЕЦЕПТ НАШЕГО ДАТАПАКА: обычный дешёвый крафт Катализатора заменён на настоящий эндгейм-рецепт, объединяющий Энд, Oritech и Mekanism!",
+      "ТОЧНЫЙ КРАФТ (3×3):",
+      "• По 4 углам: Atomic Alloy (Mekanism)",
+      "• По 4 сторонам: Fluxite (Oritech)",
+      "• В центре: Слиток Эндерита (Enderite Mod)",
+      "КАК ПОСТРОИТЬ ПОРТАЛ: выложи рамку как портал в Незер, но из КАМЕННЫХ КИРПИЧЕЙ (Stone Bricks), и кликни по ней ПКМ Катализатором!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          190,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_enderite_ore"
+  ],
+  "tasks": {
+    "cat": {
+      "type": "theseus:item",
+      "title": "Катализатор Undergarden",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:catalyst"
+      },
+      "item": "undergarden:catalyst",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "200 опыта",
+      "xptype": "points",
+      "amount": 200
+    }
+  }
+}

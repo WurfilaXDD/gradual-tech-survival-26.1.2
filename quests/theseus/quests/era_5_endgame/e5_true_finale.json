@@ -1,0 +1,87 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:dragon_head"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "ИСТИННЫЙ ФИНАЛ: Повелитель Миров",
+    "subtitle": "Абсолютное прохождение Gradual Tech Survival!",
+    "description": [
+      "Ты прошёл весь путь: от первых палок из листвы и кремнёвого топора через шестерни Create, заводы Oritech, термоядерные реакторы Mekanism, обновлённый Энд Stellarity и глубины The Undergarden!",
+      "Собери вместе 4 величайших трофея всех эндгейм-веток:",
+      "• Слиток Эндерита (Enderite Mod)",
+      "• Забытый слиток (босс The Undergarden)",
+      "• Чёрная дыра (вершина Oritech)",
+      "• Контроллер Термоядерного реактора (вершина Mekanism)",
+      "Поздравляем команду с полным прохождением Gradual Tech Survival!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          675,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_forgotten_gear",
+    "e5_black_hole",
+    "e5_empress_boss"
+  ],
+  "tasks": {
+    "t_end": {
+      "type": "theseus:item",
+      "title": "Слиток Эндерита",
+      "icon": {
+        "type": "theseus:item",
+        "item": "enderitemod:enderite_ingot"
+      },
+      "item": "enderitemod:enderite_ingot",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "t_ug": {
+      "type": "theseus:item",
+      "title": "Forgotten Ingot",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:forgotten_ingot"
+      },
+      "item": "undergarden:forgotten_ingot",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "t_ori": {
+      "type": "theseus:item",
+      "title": "Black Hole (Oritech)",
+      "icon": {
+        "type": "theseus:item",
+        "item": "oritech:black_hole"
+      },
+      "item": "oritech:black_hole",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "t_mek": {
+      "type": "theseus:item",
+      "title": "Fusion Reactor Controller",
+      "icon": {
+        "type": "theseus:item",
+        "item": "mekanismgenerators:fusion_reactor_controller"
+      },
+      "item": "mekanismgenerators:fusion_reactor_controller",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "1000 опыта",
+      "xptype": "points",
+      "amount": 1000
+    }
+  }
+}

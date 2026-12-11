@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "undergarden:forgotten_pickaxe"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "Забытое снаряжение",
+    "subtitle": "Апгрейд инструментов силой Забытого Стража",
+    "description": [
+      "Найди в Катакомбах шаблон улучшения (Forgotten Upgrade Smithing Template) и улучши Cloggrum-инструменты Забытым слитком на кузнечном столе!",
+      "Забытое оружие наносит увеличенный урон обитателям The Undergarden, а Забытая кирка мгновенно крушит породы Подземелья."
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          570,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_catacombs_boss"
+  ],
+  "tasks": {
+    "fpick": {
+      "type": "theseus:item",
+      "title": "Forgotten Pickaxe",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:forgotten_pickaxe"
+      },
+      "item": "undergarden:forgotten_pickaxe",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "fsword": {
+      "type": "theseus:item",
+      "title": "Forgotten Sword",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:forgotten_sword"
+      },
+      "item": "undergarden:forgotten_sword",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "300 опыта",
+      "xptype": "points",
+      "amount": 300
+    }
+  }
+}

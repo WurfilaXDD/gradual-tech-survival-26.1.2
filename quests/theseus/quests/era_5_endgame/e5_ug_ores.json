@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "undergarden:cloggrum_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Руды Подземелья: Cloggrum и Froststeel",
+    "subtitle": "Первые металлы нового измерения",
+    "description": [
+      "Исследуй пещеры и глубинные скалы (Depthrock и Shiverstone) The Undergarden:",
+      "• Cloggrum — прочный базовый металл Подземелья (из него делаются щиты, боевые топоры и основа под Забытое снаряжение).",
+      "• Froststeel — ледяной металл из холодных слоёв Shiverstone; оружие из него замедляет врагов при ударе!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          380,
+          -45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_enter_undergarden"
+  ],
+  "tasks": {
+    "clog": {
+      "type": "theseus:item",
+      "title": "Слиток Cloggrum",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:cloggrum_ingot"
+      },
+      "item": "undergarden:cloggrum_ingot",
+      "amount": 16,
+      "collection": "automatic"
+    },
+    "frost": {
+      "type": "theseus:item",
+      "title": "Слиток Froststeel",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:froststeel_ingot"
+      },
+      "item": "undergarden:froststeel_ingot",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "180 опыта",
+      "xptype": "points",
+      "amount": 180
+    }
+  }
+}

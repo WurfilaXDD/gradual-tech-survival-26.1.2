@@ -2,13 +2,13 @@
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.1.2-4CAF50?style=for-the-badge)
 ![NeoForge](https://img.shields.io/badge/NeoForge-26.1.2.130-E67E22?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-1.2.5-38BDF8?style=for-the-badge)
-![Mods](https://img.shields.io/badge/Mods-95%20%2B%202%20Shaders-A855F7?style=for-the-badge)
-![Quests](https://img.shields.io/badge/Quests-82%20(6%20Chapters)-F59E0B?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.3.0-38BDF8?style=for-the-badge)
+![Mods](https://img.shields.io/badge/Mods-97%20%2B%202%20Shaders-A855F7?style=for-the-badge)
+![Quests](https://img.shields.io/badge/Quests-96%20(7%20Chapters)-F59E0B?style=for-the-badge)
 
-**Gradual Tech Survival** — поэтапная техно-выживальческая сборка для кооперативной игры, объединяющая суровый (но без лишней духоты) старт в духе *Better Than Wolves* с единой индустриальной лестницей **Primity → Create → Oritech + Powah! → Mekanism → 12 Глаз Энда**.
+**Gradual Tech Survival** — поэтапная техно-выживальческая сборка для кооперативной игры, объединяющая суровый (но без лишней духоты) старт в духе *Better Than Wolves* с единой индустриальной и приключенческой лестницей **Primity → Create → Oritech + Powah! → Mekanism → Пост-Дракон (Stellarity + Enderite + The Undergarden)**.
 
-Перескочить этапы за счёт лута из данжей нельзя: за честную последовательность отвечают **настоящие хардлоки Chapters 2.6**, **единый датапак унификации и склейки рецептов** и **82 подробных квеста Theseus Quests** с точными крафтами прямо в описаниях.
+Убийство Дракона Края здесь — **не финал, а врата в Эпоху 5**: за честную последовательность отвечают **5 стадий хардлоков Chapters 2.6**, **единый датапак унификации и склейки рецептов** и **96 подробных квестов Theseus Quests** с точными крафтами прямо в описаниях.
 
 ---
 
@@ -20,12 +20,14 @@ flowchart LR
     E1["⚙️ Эпоха 1: Андезит<br/>Доменная печь • Алмазы<br/>Базовый Create (616 предм.)"]
     E2["🔥 Эпоха 2: Незер и Пар<br/>Сполохи • Латунь • Поезда<br/>Точные механизмы • Незерит"]
     E3["🏭 Эпоха 3: Заводы<br/>Oritech • Единая Сталь<br/>Нефть • Лазер • Powah!"]
-    E4["☢️ Эпоха 4: Хай-Тек и Энд<br/>Mekanism ×5 • QIO • Реакторы<br/>12 Глаз End Remastered"]
+    E4["☢️ Эпоха 4: Хай-Тек и Дракон<br/>Mekanism ×5 • QIO • Реакторы<br/>12 Глаз • Дракон Stellarity"]
+    E5["🌌 Эпоха 5: Пост-Дракон<br/>Stellarity (23 биома + Босс)<br/>Эндерит • Чёрная дыра • The Undergarden"]
 
     E0 -->|"16 слитков железа<br/>(era_1)"| E1
     E1 -->|"10 обсидиана + огниво<br/>(era_2)"| E2
     E2 -->|"4 Точных мех. + 8 Латун. корп.<br/>(era_3)"| E3
     E3 -->|"4 Мотора + 4 Core 3 + 4 Powah<br/>(era_4)"| E4
+    E4 -->|"Энд + 4 Дыхания Дракона<br/>(era_5)"| E5
 ```
 
 ---
@@ -38,11 +40,13 @@ flowchart LR
   - Бронза единственная (`mekanism:ingot_bronze`).
   - Моторы и ядра **Oritech** + корпуса **Powah!** требуют **Точные механизмы** и **Латунные корпуса Create** + чугун **Primity**.
   - **Металлургический наполнитель** и **Стальной корпус Mekanism** требуют **Моторы Oritech**, **Machine Core 3** и **Dielectric Casing Powah!**.
-- **📖 82 подробных квеста (6 глав, Theseus Quests):** ведут за руку от первых палок из листвы и розжига костра 4 палками до термоядерного реактора и 12 Глаз Энда. 👉 Интерактивное превью всех квестов: [Интерактивная карта 82 квестов (GitHub Pages)](https://wurfilaxdd.github.io/gradual-tech-survival-26.1.2/).
+  - **Катализатор портала в The Undergarden (`undergarden:catalyst`)** переписан на эндгейм-рецепт: **Слиток Эндерита** + **4 Atomic Alloy (Mekanism)** + **4 Fluxite (Oritech)**!
+- **🌌 Пост-драконий эндгейм (Эпоха 5):** переработанный Энд (**Stellarity** — 23 биома, Алтарь Проклятых, Города Энда с испытаниями, босс *Empress of Light*), руда **Эндерит** (**Enderite Mod**), платина Энда + **Ускоритель частиц / Чёрная дыра Oritech** и целое новое подземное измерение **The Undergarden** (15 биомов, 4 руды и босс *Forgotten Guardian*).
+- **📖 96 подробных квестов (7 глав, Theseus Quests):** ведут за руку от первых палок из листвы и розжига костра 4 палками до термоядерного реактора, Эндерита и Забытого Стража. 👉 [Интерактивная карта 96 квестов (GitHub Pages)](https://wurfilaxdd.github.io/gradual-tech-survival-26.1.2/).
 - **🏕️ Умеренный хардкор без раздражающей рутины:**
   - Ванильное здоровье, **без порчи еды**, **без Waystones** (чтобы строить железные дороги и поезда Create), **без новых и элитных мобов**.
   - Сезоны (**Ecliptic Seasons**), температура и очистка воды (**Homeostatic**), костры (**Realistic Campfires** + лечение + защита от спавна), **Кровавые луны** (**Enhanced Celestials 2**), многоблочная кухня (**Cooking for Blockheads**), единый склад (**Tom's Simple Storage**), быстрая рубка деревьев (**FallingTree**).
-- **🌍 Огромный мир и структуры:** **Terralith + Tectonic + Incendium + Nullscape** + 8 структурных модов (*Dungeons & Taverns, Structory, Towns & Towers, Explorify, Moog's Structures, Villages & Pillages, Better Archeology*).
+- **🌍 Огромный мир и структуры:** **Terralith + Tectonic + Incendium + Stellarity + The Undergarden** + 8 структурных модов (*Dungeons & Taverns, Structory, Towns & Towers, Explorify, Moog's Structures, Villages & Pillages, Better Archeology*).
 - **🤝 Кооп из коробки:** **Essential Mod** (игра с другом без аренды сервера) + **Lootr** (индивидуальный лут в сундуках для каждого игрока).
 - **🚀 Оптимизация под 16 чанков + шейдеры:** **Sodium 0.9.2 + Iris 1.11.4 + Distant Horizons 3.4.1 + C2ME + ScalableLux + Chunky + Lithium + ModernFix + FerriteCore + BadOptimizations + More Culling** + 2 шейдерпака (*Complementary Reimagined* и *MakeUp Ultra Fast*).
 

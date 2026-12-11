@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:nether_star"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "Босс Энда: Empress of Light (Stellarity)",
+    "subtitle": "Брось вызов новому мега-боссу Энда!",
+    "description": [
+      "В Stellarity после Дракона тебя ждёт совершенно новый босс — Empress of Light (в духе Terraria), доступный в 3 уровнях сложности: Ночная, Дневная и Сияющая!",
+      "Изучи рецепты призыва на Алтаре Проклятых, надень MekaSuit или Эндеритовую броню, приготовь зелья и сразись с ней вместе с другом ради уникальных реликвий!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          285,
+          -95
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_enderite_gear"
+  ],
+  "tasks": {
+    "empress": {
+      "type": "theseus:check",
+      "title": "Победить босса Empress of Light в Энде"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "250 опыта",
+      "xptype": "points",
+      "amount": 250
+    }
+  }
+}

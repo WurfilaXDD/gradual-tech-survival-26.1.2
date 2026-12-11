@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "undergarden:deepturf_block"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/diamonds.png",
+    "title": "Высадка в The Undergarden",
+    "subtitle": "15 мрачных подземных биомов под коренной породой",
+    "description": [
+      "Зажигай портал из каменных кирпичей Катализатором и шагай в The Undergarden!",
+      "Тебя ждёт целый новый мир без неба, с 15 биомами, густыми грибными лесами, ядовитыми болотами, новыми рудами и опасными тварями Гнили (Rotspawn).",
+      "Захвати с собой факелы, чистую воду, Компас и лучшую броню!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          285,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_catalyst"
+  ],
+  "tasks": {
+    "ug": {
+      "type": "theseus:changed_dimension",
+      "title": "Войти в измерение The Undergarden",
+      "from": "minecraft:overworld",
+      "to": "undergarden:undergarden"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "180 опыта",
+      "xptype": "points",
+      "amount": 180
+    }
+  }
+}

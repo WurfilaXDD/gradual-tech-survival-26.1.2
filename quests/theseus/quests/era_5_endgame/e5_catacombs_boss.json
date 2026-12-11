@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "undergarden:forgotten_nugget"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/pentagons.png",
+    "title": "Катакомбы и Босс: Забытый Страж",
+    "subtitle": "Штурм древнего подземелья The Undergarden",
+    "description": [
+      "Найди в глубинах Подземелья древние Катакомбы (используй Компас Исследователя!).",
+      "В самом сердце Катакомб обитает гигантский босс — Забытый Страж (Forgotten Guardian)! Он обладает огромной бронёй и сокрушительными ударами.",
+      "За победу над ним выпадают Самородки Забытого Металла (Forgotten Nuggets) — собери минимум 9 штук, чтобы выплавить Забытый слиток!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          475,
+          0
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_ug_ores",
+    "e5_ug_utherium"
+  ],
+  "tasks": {
+    "fnug": {
+      "type": "theseus:item",
+      "title": "Forgotten Nugget",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:forgotten_nugget"
+      },
+      "item": "undergarden:forgotten_nugget",
+      "amount": 9,
+      "collection": "automatic"
+    },
+    "fing": {
+      "type": "theseus:item",
+      "title": "Forgotten Ingot",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:forgotten_ingot"
+      },
+      "item": "undergarden:forgotten_ingot",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "300 опыта",
+      "xptype": "points",
+      "amount": 300
+    }
+  }
+}

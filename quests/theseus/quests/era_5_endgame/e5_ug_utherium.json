@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "undergarden:utherium_crystal"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "Утерий и Регалий",
+    "subtitle": "Оружие против Гнили и торговля со Stoneborn",
+    "description": [
+      "Спускайся глубже в слои Depthrock / Tremblecrust:",
+      "• Utherium (Утерий) — кроваво-красный кристалл; оружие из Утерия наносит повышенный урон всем монстрам Гнили (Rotspawn)!",
+      "• Regalium (Регалий) — ценный кристалл для торговли с местными жителями Stoneborn!"
+    ],
+    "groups": {
+      "Эпоха 5: Пост-Дракон, Эндерит и Undergarden": {
+        "position": [
+          380,
+          45
+        ]
+      }
+    }
+  },
+  "dependencies": [
+    "e5_enter_undergarden"
+  ],
+  "tasks": {
+    "uth": {
+      "type": "theseus:item",
+      "title": "Кристалл Утерия",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:utherium_crystal"
+      },
+      "item": "undergarden:utherium_crystal",
+      "amount": 8,
+      "collection": "automatic"
+    },
+    "reg": {
+      "type": "theseus:item",
+      "title": "Кристалл Регалия",
+      "icon": {
+        "type": "theseus:item",
+        "item": "undergarden:regalium_crystal"
+      },
+      "item": "undergarden:regalium_crystal",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "type": "theseus:xp",
+      "title": "180 опыта",
+      "xptype": "points",
+      "amount": 180
+    }
+  }
+}
